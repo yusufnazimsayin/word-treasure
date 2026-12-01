@@ -348,7 +348,7 @@
                 menuBtn.classList.remove("d-none");
                 page = "words";
 
-                fetch('js/dictionary/' + selectedCategory + '.json?' + (+new Date))
+                fetch('js/' + selectedCategory + '.json?' + (+new Date))
                     .then(res => res.json())
                     .then(data => {
                         SELECTED_WORDS = data;
