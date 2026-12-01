@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Word Treasure</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
-    <script src="js/dictionary-categories.js?v=5"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="../js/dictionary/dictionary-categories.js?v=2"></script>
 
     <style>
         @font-face {
@@ -37,18 +38,33 @@
         }
 
         body {
-            background-color: black;
+            background-color: rgba(0, 0, 0, 0.786);
             font-size: 1.8em;
          /*   background-image: url("images/pngtree-colorful-leaves-2.png");  */
         }
 
-        .alert-word {
-            background-image: linear-gradient(#b18c5e, saddlebrown, #b18c5e);
-            color: white;
-        }
-
         button {
             font-size: 0.8em !important;
+        }
+
+        .app-options {
+            display: flex;
+            justify-content: center;
+            column-gap: 2em;
+            margin-top: 1em;
+            margin-bottom: 1em;
+        }
+
+        .app-options button {
+            background-color: transparent;
+            padding: 5px;
+            border: none;
+        }
+
+        .question {
+            background-image: linear-gradient(#b18c5e, saddlebrown, #b18c5e);
+            color: white;
+            text-align: center;
         }
 
         .btn-option {
@@ -84,6 +100,11 @@
             color: lime;
         }
 
+        .categories {
+            flex-wrap: wrap; 
+            justify-content: space-around;
+        }
+
         .categories .badge {
             position: absolute;
             top: 0;
@@ -99,6 +120,7 @@
             color: white;
             min-height: 100px;
             margin-bottom: 1em;
+            word-wrap: break-word;
             font-size: 0.7em !important;
         }
 
@@ -112,7 +134,6 @@
             background-color: #21252a;
             color: white;
             border: 1px solid grey;
-            border-top: none;
             font-family: DSEG7, sans-serif;
             font-size: 0.8em;
         }
@@ -127,6 +148,13 @@
 
         button.btn.btn-option:disabled {
             opacity: 1;
+        }
+
+        .dictionary {
+            justify-content: center;
+            overflow-y: auto; 
+            max-height: 50vh;
+            row-gap: 1em;
         }
 
         .example {
@@ -169,71 +197,84 @@
 </head>
 <body>
 
-    <nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
-        <div class="container-fluid row m-0">
+    <nav class="navbar md:navbar-expand bg-1" data-bs-theme="dark">
+        
+        <div class="container-fluid">
             <div class="d-flex col p-0" style="justify-content: center; align-items: center">
-                <a class="btn btn-menu fs-2 d-none" href="#" id="menuBtn">☰</a>
-                <select class="form-select form-select-lg" id="fromLang">
-                    <option value="tr" selected>🇹🇷 Turkish</option>
-                    <option value="en">🇬🇧 English</option>
-                    <option value="es">🇪🇸 Spanish</option>
-                    <option value="fr">🇫🇷 French</option>
-                    <option value="it">🇮🇹 Italian</option>
-                    <option value="de">🇩🇪 German</option>
-                    <option value="ru">🇷🇺 Russian</option>
-                </select>
-            </div>
-            <div class="d-flex col-2 p-0" style="color: #ba1dff; font-size: 1.5em; justify-content: center; align-items: center">
-                ⮕
+                <a class="btn btn-menu d-none" href="#" id="menuBtn">☰</a>
+            
+                <div class="combobox" data-bs-toggle="combobox" data-bs-name="role" id="fromLang">
+                    <input class="form-control combobox-input text-lg" id="comboboxRole" placeholder="Choose a language">
+                </div>
+                <div class="menu fromLang text-2xl">
+                    <button class="menu-item" type="button" data-bs-value="tr">🇹🇷 Turkish</button>
+                    <button class="menu-item" type="button" data-bs-value="en">🇬🇧 English</button>
+                    <button class="menu-item" type="button" data-bs-value="es">🇪🇸 Spanish</button>
+                    <button class="menu-item" type="button" data-bs-value="fr">🇫🇷 French</button>
+                    <button class="menu-item" type="button" data-bs-value="it">🇮🇹 Italian</button>
+                    <button class="menu-item" type="button" data-bs-value="de">🇩🇪 German</button>
+                    <button class="menu-item" type="button" data-bs-value="ru">🇷🇺 Russian</button>
+                </div>
             </div>
             <div class="d-flex col p-0" style="justify-content: center; align-items: center">
-                <select class="form-select form-select-lg" id="toLang">
-                    <option value="tr">🇹🇷 Turkish</option>
-                    <option value="en">🇬🇧 English</option>
-                    <option value="es" selected>🇪🇸 Spanish</option>
-                    <option value="fr">🇫🇷 French</option>
-                    <option value="it">🇮🇹 Italian</option>
-                    <option value="de">🇩🇪 German</option>
-                    <option value="ru">🇷🇺 Russian</option>
-                </select>
+                <div class="combobox" data-bs-toggle="combobox" data-bs-name="role">
+                    <input class="form-control combobox-input text-lg text-end" id="comboboxRole" placeholder="Choose a language">
+                </div>
+                <div class="menu toLang text-2xl" id="toLang">
+                    <button class="menu-item" type="button" data-bs-value="tr">🇹🇷 Turkish</button>
+                    <button class="menu-item" type="button" data-bs-value="en">🇬🇧 English</button>
+                    <button class="menu-item" type="button" data-bs-value="es">🇪🇸 Spanish</button>
+                    <button class="menu-item" type="button" data-bs-value="fr">🇫🇷 French</button>
+                    <button class="menu-item" type="button" data-bs-value="it">🇮🇹 Italian</button>
+                    <button class="menu-item" type="button" data-bs-value="de">🇩🇪 German</button>
+                    <button class="menu-item" type="button" data-bs-value="ru">🇷🇺 Russian</button>
+                </div>
             </div>
         </div>
     </nav>
 
     <div class="container-fluid text-center">
-        <div id="categories" class="categories pt-4" style="display: flex; flex-wrap: wrap; justify-content: space-around;">
-
+        <div id="categories" class="categories pt-4 hstack gap-3">
         </div>
 
         <div id="words" class="row words d-none">
             <div class="col-lg"></div>
             <div class="col-lg">
-                <div class="score-board p-2 mb-2">
-                    <div class="col d-flex" style="justify-content: center; align-items: center">
-                        <span class="me-3 mb-1">🤗</span>
-                        <span class="success">0</span>
-                    </div>
-                    <div class="col d-flex" style="justify-content: center; align-items: center">
-                        <span class="me-3 mb-1">😔</span>
-                        <span class="failure">0</span>
-                    </div>
+                <div class="app-options">
+                    <button id="btn-guess-game" class="border-2 border-info"><img src="images/translator.png" width="100"/></button>
+                    <button id="btn-dictionary" class="border-2 border-danger"><img src="images/dictionary.png" width="100"/></button>
                 </div>
+                <div id="guess-game" class="d-none">
+                    <div class="score-board p-2 mb-2">
+                        <div class="col d-flex" style="justify-content: center; align-items: center">
+                            <span class="me-3 mb-1">🤗</span>
+                            <span class="success">0</span>
+                        </div>
+                        <div class="col d-flex" style="justify-content: center; align-items: center">
+                            <span class="me-3 mb-1">😔</span>
+                            <span class="failure">0</span>
+                        </div>
+                    </div>
 
-                <div class="alert alert-word mb-3 p-1 fw-bold question" id="question"></div>
+                    <button type="button" class="d-block w-100 btn question mb-3 p-1 fw-bold" id="question"></button>
 
-                <div class="example d-none" id="example-from"></div>
+                    <div class="example d-none" id="example-from"></div>
 
-                <button type="button" class="d-block w-100 btn btn-option mb-3 mt-4"></button>
+                    <button type="button" class="d-block w-100 btn btn-option mb-3 mt-4"></button>
 
-                <button type="button" class="d-block w-100 btn btn-option mb-3"></button>
+                    <button type="button" class="d-block w-100 btn btn-option mb-3"></button>
 
-                <button type="button" class="d-block w-100 btn btn-option mb-3"></button>
+                    <button type="button" class="d-block w-100 btn btn-option mb-3"></button>
 
-                <button type="button" class="d-block w-100 btn btn-option mb-3"></button>
+                    <button type="button" class="d-block w-100 btn btn-option mb-3"></button>
 
-                <button type="button" class="d-block w-100 btn btn-next mt-4" id="nextButton"><img src="images/next.png" style="width: 40px"/></button>
+                    <button type="button" class="d-block w-100 btn btn-next mt-4" id="nextButton"><img src="images/next.png" style="width: 40px"/></button>
 
-                <div class="example d-none" id="example-to"></div>
+                    <div class="example d-none" id="example-to"></div>
+                </div>
+                <div id="dictionary" class="dictionary row">
+
+                </div>
             </div>
             <div class="col-lg"></div>
         </div>
@@ -250,11 +291,15 @@
         const failureDisplay = document.querySelector(".score-board .failure");
         const categoriesDiv = document.getElementById("categories");
         const wordsDiv = document.getElementById("words");
+        const gameDiv = document.getElementById("guess-game");
+        const dictionaryDiv = document.getElementById("dictionary");
         const question = document.getElementById("question");
         const example_from = document.getElementById("example-from");
         const example_to = document.getElementById("example-to");
         const optionButtons = document.querySelectorAll(".btn-option");
         const nextButton = document.getElementById("nextButton");
+        const gussGameButton = document.getElementById("btn-guess-game");
+        const dictionaryButton = document.getElementById("btn-dictionary");
         let page = "categories";
         let selectedCategory = "";
         let answer;
@@ -263,32 +308,51 @@
 
         let from = searchParams.get("from") || "tr";
         let to = searchParams.get("to") || "es";
-       
-        fromLang.value = from;
-        toLang.value = to;
 
         let SELECTED_WORDS = [];
 
+        document.querySelector(".fromLang [data-bs-value=" + from + "]").classList.add("selected");
+        document.querySelector(".toLang [data-bs-value=" + to + "]").classList.add("selected");
+
         menuBtn.addEventListener("click", function (ev) {
             categoriesDiv.classList.remove("d-none");
+            categoriesDiv.classList.add("d-flex");
+            gameDiv.classList.add("d-none");
+            dictionaryDiv.classList.add("d-none");
             wordsDiv.classList.add("d-none");
             menuBtn.classList.add("d-none");
             page = "categories";
+        });
+
+        gussGameButton.addEventListener("click", function (ev) {
+            gameDiv.classList.remove("d-none");
+            dictionaryDiv.classList.add("d-none");
+            gussGameButton.classList.add("border");
+            dictionaryButton.classList.remove("border");
+        });
+
+        dictionaryButton.addEventListener("click", function (ev) {
+            listSelectedCategoryWords();
+            dictionaryDiv.classList.remove("d-none");
+            gameDiv.classList.add("d-none");
+            dictionaryButton.classList.add("border");
+            gussGameButton.classList.remove("border");
         });
 
         categoriesDiv.addEventListener("click", function (event) {
             if (event.target.dataset.category) {
                 selectedCategory = event.target.dataset.category;
                 categoriesDiv.classList.add("d-none");
+                categoriesDiv.classList.remove("d-flex");
                 wordsDiv.classList.remove("d-none");
                 menuBtn.classList.remove("d-none");
                 page = "words";
 
-                fetch('js/' + selectedCategory + '.json?' + (+new Date))
+                fetch('js/dictionary/' + selectedCategory + '.json?' + (+new Date))
                     .then(res => res.json())
                     .then(data => {
                         SELECTED_WORDS = data;
-                   //     alert(SELECTED_WORDS.length)
+                    //    alert(SELECTED_WORDS.length)
                         nextWord();
                     });
             }
@@ -337,8 +401,8 @@
             nextWord();
         });
 
-        fromLang.addEventListener("change",function () {
-            from = fromLang.value;
+        fromLang.addEventListener("change.bs.combobox",function () {
+            from = event.value;
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
             resetScore();
@@ -349,8 +413,8 @@
             }
         });
 
-        toLang.addEventListener("change",function () {
-            to = toLang.value;
+        toLang.addEventListener("change.bs.combobox",function () {
+            to = event.value;
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
             resetScore();
@@ -372,11 +436,28 @@
 
                 let button = document.createElement("button");
 
-                button.classList.add("col-lg", "btn");
+                button.classList.add("col-lg", "btn", "text-wrap");
                 button.innerHTML = category[from] + '<span class="badge rounded-pill bg-danger">' + category.count + '</span>';
                 button.dataset.category = category["en"];
 
                 categoriesDiv.appendChild(button);
+            }
+        }
+
+        function listSelectedCategoryWords() {
+            dictionaryDiv.innerHTML = "";
+            for(let word of SELECTED_WORDS) {
+                let left = document.createElement("button");
+                let right = document.createElement("button");
+
+                left.innerHTML = word[from];
+                right.innerHTML = word[to];
+
+                left.classList.add("col-5", "btn-subtle", "theme-primary");
+                right.classList.add("col-5", "btn-subtle", "theme-success");
+
+                dictionaryDiv.appendChild(left);
+                dictionaryDiv.appendChild(right);
             }
         }
 
