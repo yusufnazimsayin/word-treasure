@@ -466,6 +466,10 @@
                 dictionaryDiv.appendChild(left);
                 dictionaryDiv.appendChild(right);
             }
+
+            requestAnimationFrame(() => {
+                dictionaryDiv.scrollTop = 0;
+            });
         }
 
         function nextWord() {
