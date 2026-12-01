@@ -110,16 +110,5 @@ const CATEGORIES = [
         "ru": "",
 		"po": "",
 		"count": 386
-    } ,
-    {
-        "en": "Eating out",
-        "es": "Comer fuera",
-        "fr": "Manger dehors",
-        "it": "Mangiare fuori",
-        "de": "Auswärts essen",
-        "tr": "Dışarıda yemek yeme",
-        "ru": "",
-		"po": "",
-		"count": 1
-    }
+    } 
 ];
