@@ -217,10 +217,10 @@
                 </div>
             </div>
             <div class="d-flex col p-0" style="justify-content: center; align-items: center">
-                <div class="combobox" data-bs-toggle="combobox" data-bs-name="role">
+                <div class="combobox" data-bs-toggle="combobox" data-bs-name="role" id="toLang">
                     <input class="form-control combobox-input text-lg text-end" id="comboboxRole" placeholder="Choose a language">
                 </div>
-                <div class="menu toLang text-2xl" id="toLang">
+                <div class="menu toLang text-2xl">
                     <button class="menu-item" type="button" data-bs-value="tr">🇹🇷 Turkish</button>
                     <button class="menu-item" type="button" data-bs-value="en">🇬🇧 English</button>
                     <button class="menu-item" type="button" data-bs-value="es">🇪🇸 Spanish</button>
@@ -411,6 +411,7 @@
             } else {
                 nextWord();
             }
+            listSelectedCategoryWords();
         });
 
         toLang.addEventListener("change.bs.combobox",function () {
@@ -421,6 +422,7 @@
             if (page !== "categories") {
                 nextWord();
             }
+            listSelectedCategoryWords();
         });
 
         function resetScore() {
@@ -453,8 +455,8 @@
                 left.innerHTML = word[from];
                 right.innerHTML = word[to];
 
-                left.classList.add("col-5", "btn-subtle", "theme-primary");
-                right.classList.add("col-5", "btn-subtle", "theme-success");
+                left.classList.add("col-5", "btn-subtle", "theme-primary", "text-wrap");
+                right.classList.add("col-5", "btn-subtle", "theme-success", "text-wrap");
 
                 dictionaryDiv.appendChild(left);
                 dictionaryDiv.appendChild(right);
