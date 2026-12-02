@@ -61,6 +61,10 @@
             border: none;
         }
 
+        .app-options button img {
+            width: 100px;
+        }
+
         .question {
             background-image: linear-gradient(#b18c5e, saddlebrown, #b18c5e);
             color: white;
@@ -189,6 +193,14 @@
             .dictionary button {
                 font-size: 0.6em !important;
             }
+
+            .app-options {
+                column-gap: 1em;
+            }
+
+            .app-options button img {
+                width: 15vw;
+            }
         }
 
         @media (min-width: 768px) {
@@ -212,8 +224,6 @@
         
         <div class="container-fluid">
             <div class="d-flex col p-0" style="justify-content: center; align-items: center">
-                <a class="btn btn-menu d-none" href="#" id="menuBtn">☰</a>
-            
                 <div class="combobox" data-bs-toggle="combobox" data-bs-name="role" id="fromLang">
                     <input class="form-control combobox-input text-lg" id="comboboxRole" placeholder="Choose a language">
                 </div>
@@ -252,8 +262,9 @@
             <div class="col-lg"></div>
             <div class="col-lg">
                 <div class="app-options">
-                    <button id="btn-guess-game" class="border-2 border-info"><img src="images/translator.png" width="100"/></button>
-                    <button id="btn-dictionary" class="border-2 border-danger"><img src="images/dictionary.png" width="100"/></button>
+                    <button id="btn-menu"><img src="images/category.png"/></button>
+                    <button id="btn-dictionary" class="border-2 border-danger"><img src="images/dictionary.png"/></button>
+                    <button id="btn-guess-game" class="border-2 border-info"><img src="images/translator.png"/></button>
                 </div>
                 <div id="guess-game" class="d-none">
                     <div class="score-board p-2 mb-2">
@@ -295,7 +306,7 @@
 
     const WORD_TREASURE = (function () {
 
-        const menuBtn = document.getElementById("menuBtn");
+        const menuBtn = document.getElementById("btn-menu");
         const fromLang = document.getElementById("fromLang");
         const toLang = document.getElementById("toLang");
         const successDisplay = document.querySelector(".score-board .success");
@@ -331,7 +342,6 @@
             gameDiv.classList.add("d-none");
             dictionaryDiv.classList.add("d-none");
             wordsDiv.classList.add("d-none");
-            menuBtn.classList.add("d-none");
             page = "categories";
         });
 
