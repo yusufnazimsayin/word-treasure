@@ -363,7 +363,7 @@
             if (event.target.dataset.category) {
                 selectedCategory = event.target.dataset.category;
                 
-                fetch('js/wordmania/' + selectedCategory + '.json?' + (+new Date))
+                fetch('js/' + selectedCategory + '.json?' + (+new Date))
                     .then(res => res.json())
                     .then(data => {
                         SELECTED_WORDS = data;
