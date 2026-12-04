@@ -43,11 +43,15 @@
          /*   background-image: url("images/pngtree-colorful-leaves-2.png");  */
         }
 
+        .main.container {
+            height: calc(100vh - 60px);
+        }
+
         button {
             font-size: 0.8em !important;
         }
 
-        .app-options {
+        .app-menu {
             display: flex;
             justify-content: center;
             column-gap: 2em;
@@ -55,22 +59,22 @@
             margin-bottom: 1em;
         }
 
-        .app-options button {
+        .app-menu button {
             background-color: transparent;
             padding: 5px;
             border-width: 5px;
         }
 
-        .app-options button.btn-guess-game.selected {
+        .app-menu button.btn-guess-game.selected {
             border-color: deepskyblue;
         }
 
-        .app-options button.btn-dictionary.selected {
+        .app-menu button.btn-dictionary.selected {
             border-color: rgb(255, 0, 81);
         }
 
-        .app-options button img {
-            width: 100px;
+        .app-menu button img {
+            width: 80px;
         }
 
         .question {
@@ -108,14 +112,11 @@
             color: white;
         }
 
-        .btn-menu:hover {
-            color: lime;
-        }
-
         .categories {
             flex-wrap: wrap; 
             justify-content: space-around;
             align-content: start;
+            column-gap: 1em;
         }
 
         .categories .badge {
@@ -186,6 +187,10 @@
             border-color: transparent transparent #971e3c transparent;
         }
 
+        *[data-category] {
+            width: 200px;
+        }
+
         @media (max-width: 768px) {
             *[data-category] {
                 width: 150px;
@@ -195,40 +200,27 @@
                 font-size: 0.6em !important;
             }
 
-            .app-options {
+            .app-menu {
                 column-gap: 1em;
             }
 
-            .app-options button img {
-                width: 15vw;
+            .app-menu button img {
+                width: 10vw;
             }
 
             table {
                 font-size: 0.7em;
             }
         }
-
-        @media (min-width: 768px) {
-            *[data-category] {
-                max-width: 200px;
-                min-width: 200px;
-            }
-
-            .words {
-                width: 50vw;
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
     </style>
 </head>
-<body class="d-flex flex-column vh-100 overflow-hidden">
 
-    <nav class="navbar md:navbar-expand bg-1" data-bs-theme="dark">
+<body>
+    <nav class="navbar bg-1" data-bs-theme="dark">
         <div class="container-fluid">
             <div class="d-flex col p-0" style="justify-content: center; align-items: center">
                 <div class="combobox" data-bs-toggle="combobox" data-bs-name="role" id="from-lang">
-                    <input class="form-control combobox-input text-lg" id="comboboxRole" placeholder="Choose a language">
+                    <input class="form-control combobox-input text-lg" placeholder="Choose a language">
                 </div>
                 <div class="menu fromLang text-2xl">
                     <button class="menu-item" type="button" data-bs-value="tr">🇹🇷 Turkish</button>
@@ -242,7 +234,7 @@
             </div>
             <div class="d-flex col p-0" style="justify-content: center; align-items: center">
                 <div class="combobox" data-bs-toggle="combobox" data-bs-name="role" id="to-lang">
-                    <input class="form-control combobox-input text-lg text-end" id="comboboxRole" placeholder="Choose a language">
+                    <input class="form-control combobox-input text-lg text-end" placeholder="Choose a language">
                 </div>
                 <div class="menu toLang text-2xl">
                     <button class="menu-item" type="button" data-bs-value="tr">🇹🇷 Turkish</button>
@@ -257,17 +249,18 @@
         </div>
     </nav>
 
-    <div class="d-flex flex-column flex-grow-1 py-3 text-center" style="min-height: 0;"">
-        <div id="categories" class="categories overflow-y-auto pt-4 hstack gap-3" style="min-height: 0;"">
+    <div class="container d-flex flex-column main">
+
+        <div id="categories" class="categories d-flex overflow-y-auto pt-4" style="min-height: 0;">
         </div>
 
-        <div id="words" class="d-flex flex-grow-1 flex-column words d-none" style="min-height: 0;"">
-            <div class="app-options flex-shrink-0">
+        <div id="words" class="d-flex flex-grow-1 flex-column d-none" style="min-height: 0;">
+            <div class="app-menu flex-shrink-0">
                 <button id="btn-categories"><img src="images/category.png"/></button>
                 <button id="btn-dictionary" class="btn-dictionary"><img src="images/dictionary.png"/></button>
                 <button id="btn-guess-game" class="btn-guess-game"><img src="images/translator.png"/></button>
             </div>
-            <div id="guess-game" class="flex-grow-1 p-4 d-none">
+            <div id="guess-game" class="flex-grow-1 mt-0 d-none" style="min-height: 0;">
                 <div class="score-board mb-2">
                     <div class="col d-flex" style="justify-content: center; align-items: center">
                         <span class="me-3 mb-1">🤗</span>
@@ -279,23 +272,30 @@
                     </div>
                 </div>
 
-                <button type="button" class="d-block w-100 btn question mb-3 p-1 fw-bold" id="question"></button>
+                <div class="row gap-1">
+                    <div class="lg:col-4 d-none">
+                        <img class="w-100  rounded" src="" id="picture">
+                    </div>
+                    <div class="d-flex flex-column lg:col">
+                        <button type="button" class="d-block w-100 btn question mb-3 p-1 fw-bold text-wrap" id="question"></button>
 
-                <div class="example d-none" id="example-from"></div>
+                        <div class="example d-none" id="example-from"></div>
 
-                <button type="button" class="d-block w-100 btn btn-option my-4"></button>
+                        <button type="button" class="d-block w-100 btn btn-option my-4 text-wrap"></button>
 
-                <button type="button" class="d-block w-100 btn btn-option my-3"></button>
+                        <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
 
-                <button type="button" class="d-block w-100 btn btn-option my-3"></button>
+                        <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
 
-                <button type="button" class="d-block w-100 btn btn-option my-3"></button>
+                        <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
 
-                <button type="button" class="d-block w-100 btn btn-next my-4" id="nextButton"><img src="images/next.png" style="width: 40px"/></button>
+                        <button type="button" class="d-block w-100 btn btn-next my-4" id="nextButton"><img src="images/next.png" style="width: 40px"/></button>
 
-                <div class="example d-none" id="example-to"></div>
+                        <div class="example d-none" id="example-to"></div>
+                    </div>
+                </div>    
             </div>
-            <div class="table-responsive table-card flex-grow-1 overflow-auto m-4 d-none" id="dictionary" style="min-height: 0;"">
+            <div class="table-responsive table-card flex-grow-1 overflow-auto mt-0 d-none" id="dictionary" style="min-height: 0;">
                 <table class="table table-bordered" id="table-dictionary"></table>
             </div>
         </div>
@@ -313,6 +313,7 @@
         const dictionary = document.getElementById("dictionary");
         const dictionaryTable = document.getElementById("table-dictionary");
         const question = document.getElementById("question");
+        const picture = document.getElementById("picture");
         const example_from = document.getElementById("example-from");
         const example_to = document.getElementById("example-to");
         const optionButtons = document.querySelectorAll(".btn-option");
@@ -359,34 +360,32 @@
             }
         });
 
-        categories.addEventListener("click", function (event) {
-            if (event.target.dataset.category) {
+        categories.addEventListener("click", async function (event) {
+            if (event.target.dataset.category && event.target.dataset.wordCount > 4) {
                 selectedCategory = event.target.dataset.category;
-                
-                fetch('js/' + selectedCategory + '.json?' + (+new Date))
-                    .then(res => res.json())
-                    .then(data => {
-                        SELECTED_WORDS = data;
-                    //    alert(SELECTED_WORDS.length)
-                        categories.classList.add("d-none");
-                        words.classList.remove("d-none");
-                        nextWord();
-                        listSelectedCategoryWords();
-                    });
+
+                const response = await fetch('js/' + selectedCategory.replace(/\s+/g, "_") + '.json?' + (Date.now()));
+
+                const data = await response.json();
+
+                SELECTED_WORDS = data;
+
+                categories.classList.add("d-none");
+
+                words.classList.remove("d-none");
+
+                nextWord();
+                listSelectedCategoryWords();       
             }
         });
 
         categoriesButton.addEventListener("click", function () {
             categories.classList.remove("d-none");
             words.classList.add("d-none");
-            
-            if (game.checkVisibility()) {
-                game.classList.add("d-none");
-            }
-
-            if (dictionary.checkVisibility()) {
-                dictionary.classList.add("d-none");
-            }
+            game.classList.add("d-none");
+            dictionary.classList.add("d-none");
+            gameButton.classList.remove("selected");
+            dictionaryButton.classList.remove("selected");
         });
 
         gameButton.addEventListener("click", function () {
@@ -462,6 +461,7 @@
                 button.classList.add("col-lg", "btn", "text-wrap");
                 button.innerHTML = category[from] + '<span class="badge rounded-pill bg-danger">' + category.count + '</span>';
                 button.dataset.category = category["en"];
+                button.dataset.wordCount = category["count"];
 
                 categories.appendChild(button);
             }
@@ -516,6 +516,14 @@
                 optionButtons[i].innerHTML = option[to];
                 optionButtons[i].dataset.answer = answer[to] === option[to] ? "1" : "";
                 i++;
+            }
+
+            if (answer.i) {
+                let img = answer.i === "en" ? answer.en : answer.i;
+                picture.parentElement.classList.remove("d-none");
+                picture.src = "images/pictures/" + selectedCategory + "/" + img + ".jpg";
+            } else {
+                picture.parentElement.classList.add("d-none");
             }
         }
 
