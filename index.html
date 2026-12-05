@@ -103,7 +103,7 @@
             color: white;
         }
 
-        .btn-next {
+        .btn-next, .btn-prev {
             background-image: linear-gradient(gold, darkgoldenrod, gold);
             color: white;
         }
@@ -289,8 +289,11 @@
 
                         <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
 
-                        <button type="button" class="d-block w-100 btn btn-next my-4" id="nextButton"><img src="images/next.png" style="width: 40px"/></button>
-
+                        <div class="d-flex gap-4 my-4">
+                            <button type="button" class="btn btn-prev d-block w-100" id="prev-button"><img src="images/prev.png" style="width: 40px"/></button>
+                            <button type="button" class="btn btn-next d-block w-100" id="next-button"><img src="images/next.png" style="width: 40px"/></button>
+                        </div>
+                        
                         <div class="example d-none" id="example-to"></div>
                     </div>
                 </div>    
@@ -319,12 +322,14 @@
         const optionButtons = document.querySelectorAll(".btn-option");
         const gameButton = document.getElementById("btn-guess-game");
         const dictionaryButton = document.getElementById("btn-dictionary");
-        const nextButton = document.getElementById("nextButton");
+        const nextButton = document.getElementById("next-button");
+        const prevButton = document.getElementById("prev-button");
         const categoriesButton = document.getElementById("btn-categories");
         const successDisplay = document.querySelector(".score-board .success");
         const failureDisplay = document.querySelector(".score-board .failure");
 
         let selectedCategory = "";
+        let currentIndex = -1;
         let answer;
 
         const searchParams = new URLSearchParams(location.search);
@@ -334,11 +339,14 @@
 
         let SELECTED_WORDS = [];
 
+        const IS_SHUFFLE = true;
+
         document.querySelector(".fromLang [data-bs-value=" + from + "]").classList.add("selected");
         document.querySelector(".toLang [data-bs-value=" + to + "]").classList.add("selected");
 
         fromLang.addEventListener("change.bs.combobox",function () {
             from = event.value;
+            currentIndex = 0;
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
             resetScore();
@@ -350,6 +358,7 @@
         });
 
         toLang.addEventListener("change.bs.combobox", function () {
+            currentIndex = 0;
             to = event.value;
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
@@ -363,6 +372,8 @@
         categories.addEventListener("click", async function (event) {
             if (event.target.dataset.category && event.target.dataset.wordCount > 4) {
                 selectedCategory = event.target.dataset.category;
+
+                currentIndex = 0;
 
                 const response = await fetch('js/' + selectedCategory.replace(/\s+/g, "_") + '.json?' + (Date.now()));
 
@@ -405,6 +416,26 @@
         nextButton.addEventListener("click", function () {
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
+
+            if (!IS_SHUFFLE) {
+                currentIndex = ++currentIndex % SELECTED_WORDS.length;
+            }
+
+            nextWord();
+        });
+
+        prevButton.addEventListener("click", function () {
+            example_from.classList.add("d-none");
+            example_to.classList.add("d-none");
+
+            if (!IS_SHUFFLE) {
+                currentIndex--;
+
+                if (currentIndex < 0) {
+                    currentIndex = SELECTED_WORDS.length - 1;
+                }
+            }
+
             nextWord();
         });
 
@@ -485,25 +516,50 @@
 
             let wordCount = SELECTED_WORDS.length;
 
-            while (optionSet.size < 4) {
-                random = Math.random() * 1000000;
-                index = Math.floor(random % wordCount);
+            if (IS_SHUFFLE) {
+                while (optionSet.size < 4) {
+                    random = Math.random() * 1000000;
+                    index = Math.floor(random % wordCount);
 
-                let option = SELECTED_WORDS[index];
+                    let option = SELECTED_WORDS[index];
 
-                if (answer === option || !option[from] || !option[to]) {
-                    continue;
+                    if (answer === option || !option[from] || !option[to]) {
+                        continue;
+                    }
+
+                    if (!optionSet.has(option[to]) && !optionSet2.has(option[from])) {
+                        optionSet.add(option[to]);
+                        optionSet2.add(option[from]);
+                        options.push(option);
+                    }
                 }
 
-                if (!optionSet.has(option[to]) && !optionSet2.has(option[from])) {
-                    optionSet.add(option[to]);
-                    optionSet2.add(option[from]);
-                    options.push(option);
+                index = Math.floor(random % 4);
+                answer = options[index];
+            } else {
+                answer = SELECTED_WORDS[currentIndex];
+
+                optionSet.add(answer[to]);
+                optionSet2.add(answer[from]);
+                options.push(answer);
+
+                while (optionSet.size < 4) {
+                    random = Math.random() * 1000000;
+                    index = Math.floor(random % wordCount);
+
+                    let option = SELECTED_WORDS[index];
+
+                    if (answer === option || !option[from] || !option[to]) {
+                        continue;
+                    }
+
+                    if (!optionSet.has(option[to]) && !optionSet2.has(option[from])) {
+                        optionSet.add(option[to]);
+                        optionSet2.add(option[from]);
+                        options.push(option);
+                    }
                 }
             }
-
-            index = Math.floor(random % 4);
-            answer = options[index];
 
             question.innerHTML = answer[from];
             example_from.innerHTML = answer[from + "_"];
@@ -521,10 +577,14 @@
             if (answer.i) {
                 let img = answer.i === "en" ? answer.en : answer.i;
                 picture.parentElement.classList.remove("d-none");
-                picture.src = "images/pictures/" + selectedCategory + "/" + img + ".jpg";
+                picture.src = "images/pictures/" + selectedCategory + "/" + img + ".jpg?" + Date.now();
             } else {
-                picture.parentElement.classList.add("d-none");
+                picture.src = "images/no-image.png";
             }
+        }
+
+        picture.onerror = function() {
+            picture.src = "images/no-image.png";
         }
 
         return {
