@@ -577,7 +577,7 @@
             if (answer.i) {
                 let img = answer.i === "en" ? answer.en : answer.i;
                 picture.parentElement.classList.remove("d-none");
-                picture.src = "images/pictures/" + selectedCategory + "/" + img + ".jpg?" + Date.now();
+                picture.src = "images/pictures/" + selectedCategory + "/" + img + ".webp?" + Date.now();
             } else {
                 picture.src = "images/no-image.png";
             }
