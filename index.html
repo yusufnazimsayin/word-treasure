@@ -251,7 +251,7 @@
         </div>
     </nav>
 
-     <div class="container d-flex flex-column main notranslate" translate="no">
+    <div class="container d-flex flex-column main notranslate" translate="no">
 
         <div id="categories" class="categories d-flex overflow-y-auto pt-4" style="min-height: 0;">
         </div>
@@ -333,6 +333,8 @@
         let selectedCategory = "";
         let currentIndex = -1;
         let answer;
+        let success = 0;
+        let failure = 0;
 
         const searchParams = new URLSearchParams(location.search);
 
@@ -419,7 +421,7 @@
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
 
-        //    await getSelectedCategoryWords();
+            await getSelectedCategoryWords();
 
             if (!IS_SHUFFLE) {
                 currentIndex = ++currentIndex % SELECTED_WORDS.length;
@@ -450,7 +452,8 @@
             //    question.innerHTML += "<br/>" + answer[from + "_"];
 
                 if (button.dataset.answer) {
-                    successDisplay.innerHTML++;
+                    success++;
+                    successDisplay.innerHTM = `${success}`;
                     button.classList.add("btn-true");
 
                     if (answer[to + "_"]) {
@@ -462,7 +465,8 @@
                     }
 
                 } else {
-                    failureDisplay.innerHTML++;
+                    failure++;
+                    failureDisplay.innerHTML = `${failure}`;
                     button.classList.add("btn-false");
 
                     setTimeout(function () {
@@ -596,6 +600,8 @@
         function resetScore() {
             successDisplay.innerHTML = "0";
             failureDisplay.innerHTML = "0";
+            success = 0;
+            failure = 0;
         }
 
         picture.onerror = function() {
