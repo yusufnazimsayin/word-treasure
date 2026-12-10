@@ -453,7 +453,7 @@
 
                 if (button.dataset.answer) {
                     success++;
-                    successDisplay.innerHTM = `${success}`;
+                    successDisplay.innerHTML = `${success}`;
                     button.classList.add("btn-true");
 
                     if (answer[to + "_"]) {
