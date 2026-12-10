@@ -10,7 +10,7 @@ const CATEGORIES = [
         "tr": "İnsanlar",
         "ru": "Люди (Lyudi)",
 		"po": "",
-		"count": 108
+		"count": 107
     },
     {
         "en": "Body",
@@ -21,7 +21,7 @@ const CATEGORIES = [
         "tr": "Vücut",
         "ru": "Тело (Telo)",
 		"po": "",
-		"count": 151
+		"count": 148
     },
     {
         "en": "Clothing",
@@ -30,9 +30,9 @@ const CATEGORIES = [
         "it": "Abbigliamento",
         "de": "Kleidung",
         "tr": "Giyim",
-        "ru": "",
+        "ru": "Одежда (Odezhda)",
 		"po": "",
-		"count": 137
+		"count": 141
     },
     {
         "en": "Beauty",
@@ -110,5 +110,16 @@ const CATEGORIES = [
         "ru": "",
 		"po": "",
 		"count": 386
-    } 
+    } ,
+    {
+        "en": "Eating out",
+        "es": "Comer fuera",
+        "fr": "Manger dehors",
+        "it": "Mangiare fuori",
+        "de": "Auswärts essen",
+        "tr": "Dışarıda yemek yeme",
+        "ru": "",
+		"po": "",
+		"count": 2
+    }
 ];
