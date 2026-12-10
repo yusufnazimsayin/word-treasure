@@ -38,7 +38,7 @@
         }
 
         body {
-            background-color: rgba(0, 0, 0, 0.786);
+            background-color: rgba(11, 11, 12, 0.819);
             font-size: 1.8em;
          /*   background-image: url("images/pngtree-colorful-leaves-2.png");  */
         }
@@ -77,7 +77,7 @@
             width: 80px;
         }
 
-        .question {
+        .btn-question {
             background-image: linear-gradient(#b18c5e, saddlebrown, #b18c5e);
             color: white;
             text-align: center;
@@ -94,12 +94,12 @@
         }
 
         .btn-option.btn-true {
-            background-image: linear-gradient(palegreen, #0db91f, palegreen);
+            background-image: linear-gradient(rgb(137, 246, 137), #0db91f, #0db91f);
             color: white;
         }
 
         .btn-option.btn-false {
-            background-image: linear-gradient(lightsalmon, orangered, lightsalmon);
+            background-image: linear-gradient(lightsalmon, orangered, orangered);
             color: white;
         }
 
@@ -166,14 +166,16 @@
 
         .example {
             position: relative;
-            background-color: #971e3c;
+            background-color: #8915c7;
+            background-image: linear-gradient(rgba(161, 64, 188, 0.983), rgb(109, 19, 123), rgb(109, 19, 123));
             color: white;
             text-align: center;
             border-radius: 6px;
             padding: 5px 0;
             margin-top: -0.2em;
-            margin-bottom: 1em;
+            margin-bottom: 0.2em;
             font-size: 0.6em;
+            border-color: white;
         }
 
         .example::before {
@@ -184,7 +186,7 @@
             margin-left: -10px;
             border-width: 10px;
             border-style: solid;
-            border-color: transparent transparent #971e3c transparent;
+            border-color: transparent transparent #8915c7 transparent;
         }
 
         *[data-category] {
@@ -273,23 +275,23 @@
                 </div>
 
                 <div class="row gap-1">
-                    <div class="lg:col-4 d-none">
-                        <img class="w-100  rounded" src="" id="picture">
+                    <div class="d-flex lg:col-4 d-none align-items-center justify-content-center">
+                        <img class="w-100 h-100 object-fit-cover rounded" src="" id="picture">
                     </div>
-                    <div class="d-flex flex-column lg:col">
-                        <button type="button" class="d-block w-100 btn question mb-3 p-1 fw-bold text-wrap" id="question"></button>
+                    <div class="d-flex flex-column lg:col justify-content-between gap-3">
+                        <button type="button" class="d-block w-100 btn btn-question p-1 fw-bold text-wrap" id="question"></button>
 
                         <div class="example d-none" id="example-from"></div>
 
-                        <button type="button" class="d-block w-100 btn btn-option my-4 text-wrap"></button>
+                        <button type="button" class="d-block w-100 btn btn-option text-wrap"></button>
 
-                        <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
+                        <button type="button" class="d-block w-100 btn btn-option text-wrap"></button>
 
-                        <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
+                        <button type="button" class="d-block w-100 btn btn-option text-wrap"></button>
 
-                        <button type="button" class="d-block w-100 btn btn-option my-3 text-wrap"></button>
+                        <button type="button" class="d-block w-100 btn btn-option text-wrap"></button>
 
-                        <div class="d-flex gap-4 my-4">
+                        <div class="d-flex gap-4">
                             <button type="button" class="btn btn-prev d-block w-100" id="prev-button"><img src="images/prev.png" style="width: 40px"/></button>
                             <button type="button" class="btn btn-next d-block w-100" id="next-button"><img src="images/next.png" style="width: 40px"/></button>
                         </div>
@@ -334,8 +336,8 @@
 
         const searchParams = new URLSearchParams(location.search);
 
-        let from = searchParams.get("from") || "tr";
-        let to = searchParams.get("to") || "es";
+        let from = searchParams.get("from") || "en";
+        let to = searchParams.get("to") || "tr";
 
         let SELECTED_WORDS = [];
 
@@ -343,6 +345,10 @@
 
         document.querySelector(".fromLang [data-bs-value=" + from + "]").classList.add("selected");
         document.querySelector(".toLang [data-bs-value=" + to + "]").classList.add("selected");
+
+        if (IS_SHUFFLE) {
+            prevButton.classList.add("d-none");
+        }
 
         fromLang.addEventListener("change.bs.combobox",function () {
             from = event.value;
@@ -375,18 +381,14 @@
 
                 currentIndex = 0;
 
-                const response = await fetch('js/' + selectedCategory.replace(/\s+/g, "_") + '.json?' + (Date.now()));
-
-                const data = await response.json();
-
-                SELECTED_WORDS = data;
-
+                await getSelectedCategoryWords();  
+                
                 categories.classList.add("d-none");
 
                 words.classList.remove("d-none");
 
                 nextWord();
-                listSelectedCategoryWords();       
+                listSelectedCategoryWords();   
             }
         });
 
@@ -413,9 +415,11 @@
             gameButton.classList.remove("selected");
         });
 
-        nextButton.addEventListener("click", function () {
+        nextButton.addEventListener("click", async function () {
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
+
+        //    await getSelectedCategoryWords();
 
             if (!IS_SHUFFLE) {
                 currentIndex = ++currentIndex % SELECTED_WORDS.length;
@@ -443,6 +447,8 @@
             button.addEventListener("click", function () {
                 optionButtons.forEach(button => { button.disabled = "disabled"; });
 
+            //    question.innerHTML += "<br/>" + answer[from + "_"];
+
                 if (button.dataset.answer) {
                     successDisplay.innerHTML++;
                     button.classList.add("btn-true");
@@ -452,6 +458,7 @@
                         example_to.innerHTML = answer[to + "_"];
                         button.after(example_to);
                         example_to.classList.remove("d-none");
+                    //    button.innerHTML += "<br/>" + answer[to + "_"];
                     }
 
                 } else {
@@ -476,11 +483,6 @@
             });
         });
 
-        function resetScore() {
-            successDisplay.innerHTML = "0";
-            failureDisplay.innerHTML = "0";
-        }
-
         function initCategories() {
             categories.innerHTML = "";
 
@@ -496,6 +498,14 @@
 
                 categories.appendChild(button);
             }
+        }
+
+        async function getSelectedCategoryWords() {
+            const response = await fetch('js/' + selectedCategory.replace(/\s+/g, "_") + '.json?' + (Date.now()));
+
+            const data = await response.json();
+
+            SELECTED_WORDS = data;
         }
 
         function listSelectedCategoryWords() {
@@ -581,6 +591,11 @@
             } else {
                 picture.src = "images/no-image.png";
             }
+        }
+
+        function resetScore() {
+            successDisplay.innerHTML = "0";
+            failureDisplay.innerHTML = "0";
         }
 
         picture.onerror = function() {
