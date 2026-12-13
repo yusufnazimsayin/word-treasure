@@ -21,7 +21,7 @@ const CATEGORIES = [
         "tr": "Vücut",
         "ru": "Тело (Telo)",
 		"po": "",
-		"count": 127
+		"count": 123
     },
     {
         "en": "Clothing",
