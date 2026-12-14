@@ -13,7 +13,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "grandmother",
@@ -29,7 +30,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "grandfather",
@@ -45,7 +47,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "father",
@@ -61,7 +64,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "mother",
@@ -77,231 +81,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "uncle",
-		"es": "el tío",
-		"fr": "l'oncle",
-		"it": "lo zio",
-		"de": "der Onkel",
-		"tr": "amca [dayı]",
-		"ru": "дядя (dyadya)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "aunt",
-		"es": "la tía",
-		"fr": "la tante",
-		"it": "la zia",
-		"de": "die Tante",
-		"tr": "hala [teyze]",
-		"ru": "тѐтя (tyotya)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "brother",
-		"es": "el hermano",
-		"fr": "le frère",
-		"it": "il fratello",
-		"de": "der Bruder",
-		"tr": "erkek kardeş",
-		"ru": "брат (brat)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "sister",
-		"es": "la hermana",
-		"fr": "la sœur",
-		"it": "la sorella",
-		"de": "die Schwester",
-		"tr": "kız kardeş",
-		"ru": "сестра (sestra)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "cousin",
-		"es": "el primo",
-		"fr": "le cousin",
-		"it": "il cugino",
-		"de": "der Cousin",
-		"tr": "kuzen",
-		"ru": "двоюродный брат (dvoyurodnyy brat)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "son",
-		"es": "el hijo",
-		"fr": "le fils",
-		"it": "​il figlio",
-		"de": "der Sohn",
-		"tr": "erkek evlat [oğul]",
-		"ru": "сын (syn)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "daughter",
-		"es": "la hija",
-		"fr": "la fille",
-		"it": "la figlia",
-		"de": "die Tochter",
-		"tr": "kız evlat [kız]",
-		"ru": "дочь (doch’)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "son-in-law",
-		"es": "el yerno",
-		"fr": "le gendre",
-		"it": "il genero",
-		"de": "der Schwiegersohn",
-		"tr": "damat",
-		"ru": "зять (zyat’)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "daughter-in-law",
-		"es": "la nuera",
-		"fr": "la belle-fille",
-		"it": "la nuora",
-		"de": "die Schwiegertochter",
-		"tr": "gelin",
-		"ru": "невестка (nevestka)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "grandson",
-		"es": "el nieto",
-		"fr": "le petit-fils",
-		"it": "il nipote",
-		"de": "der Enkel",
-		"tr": "erkek torun",
-		"ru": "внук (vnuk)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "granddaughter",
-		"es": "la nieta",
-		"fr": "la petite-fille",
-		"it": "la nipote",
-		"de": "die Enkelin",
-		"tr": "kız torun",
-		"ru": "внучка (vnuchka)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "husband",
-		"es": "el esposo",
-		"fr": "le mari",
-		"it": "il marito",
-		"de": "der Ehemann",
-		"tr": "koca [eş]",
-		"ru": "муж (muzh)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "wife",
-		"es": "la esposa",
-		"fr": "la femme",
-		"it": "la moglie",
-		"de": "die Ehefrau",
-		"tr": "karı [eş]",
-		"ru": "жена (zhena)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "relatives",
-		"es": "los parientes",
-		"fr": "les parents",
-		"it": "i parenti",
-		"de": "die Verwandten",
-		"tr": "akrabalar",
-		"ru": "родственники (rodstvenniki)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "parents",
@@ -317,119 +98,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "grandchildren",
-		"es": "los nietos",
-		"fr": "les petits-enfants",
-		"it": "i nipoti",
-		"de": "die Enkelkinder",
-		"tr": "torunlar",
-		"ru": "внуки (vnuki)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "stepmother",
-		"es": "la madrastra",
-		"fr": "la belle-mère",
-		"it": "la matrigna",
-		"de": "die Stiefmutter",
-		"tr": "üvey anne",
-		"ru": "мачеха (machekha)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "stepfather",
-		"es": "el padrastro",
-		"fr": "le beau-père",
-		"it": "il patrigno",
-		"de": "der Stiefvater",
-		"tr": "üvey baba",
-		"ru": "отчим (otchim)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "stepson",
-		"es": "el hijastro",
-		"fr": "le beau-fils",
-		"it": "il figliastro",
-		"de": "der Stiefsohn",
-		"tr": "üvey oğul",
-		"ru": "пасынок (pasynok)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "stepdaughter",
-		"es": "la hijastra",
-		"fr": "la belle-fille",
-		"it": "la figliastra",
-		"de": "die Stieftochter",
-		"tr": "üvey kız",
-		"ru": "падчерица (padcheritsa)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "generation",
-		"es": "la generación",
-		"fr": "la génération",
-		"it": "la generazione",
-		"de": "die Generation",
-		"tr": "nesil [kuşak]",
-		"ru": "поколение (pokoleniye)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "grandparents",
-		"es": "los abuelos",
-		"fr": "les grands- parents",
-		"it": "i nonni",
-		"de": "die Großeltern",
-		"tr": "büyükbaba ve büyükanne",
-		"ru": "бабушка и дедушка (babushka i dedushka)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "children",
@@ -445,39 +115,331 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "partner",
-		"es": "el/la compañero/-a",
-		"fr": "le/la partenaire",
-		"it": "il/la compagno/-a",
-		"de": "der Partner/die Partnerin",
-		"tr": "partner",
-		"ru": "партнѐр (partnyor)",
+		"en": "son",
+		"es": "el hijo",
+		"fr": "le fils",
+		"it": "​il figlio",
+		"de": "der Sohn",
+		"tr": "erkek evlat [oğul]",
+		"ru": "сын (syn)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "twins",
-		"es": "los gemelos",
-		"fr": "les jumeaux",
-		"it": "i gemelli",
-		"de": "die Zwillinge",
-		"tr": "ikizler",
-		"ru": "близнецы (bliznetsy)",
+		"en": "daughter",
+		"es": "la hija",
+		"fr": "la fille",
+		"it": "la figlia",
+		"de": "die Tochter",
+		"tr": "kız evlat [kız]",
+		"ru": "дочь (doch’)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "grandparents",
+		"es": "los abuelos",
+		"fr": "les grands- parents",
+		"it": "i nonni",
+		"de": "die Großeltern",
+		"tr": "büyükbaba ve büyükanne",
+		"ru": "бабушка и дедушка (babushka i dedushka)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "grandchildren",
+		"es": "los nietos",
+		"fr": "les petits-enfants",
+		"it": "i nipoti",
+		"de": "die Enkelkinder",
+		"tr": "torunlar",
+		"ru": "внуки (vnuki)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "grandson",
+		"es": "el nieto",
+		"fr": "le petit-fils",
+		"it": "il nipote",
+		"de": "der Enkel",
+		"tr": "erkek torun",
+		"ru": "внук (vnuk)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "granddaughter",
+		"es": "la nieta",
+		"fr": "la petite-fille",
+		"it": "la nipote",
+		"de": "die Enkelin",
+		"tr": "kız torun",
+		"ru": "внучка (vnuchka)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "brother",
+		"es": "el hermano",
+		"fr": "le frère",
+		"it": "il fratello",
+		"de": "der Bruder",
+		"tr": "erkek kardeş",
+		"ru": "брат (brat)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "sister",
+		"es": "la hermana",
+		"fr": "la sœur",
+		"it": "la sorella",
+		"de": "die Schwester",
+		"tr": "kız kardeş",
+		"ru": "сестра (sestra)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "husband",
+		"es": "el esposo",
+		"fr": "le mari",
+		"it": "il marito",
+		"de": "der Ehemann",
+		"tr": "koca [eş]",
+		"ru": "муж (muzh)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "wife",
+		"es": "la esposa",
+		"fr": "la femme",
+		"it": "la moglie",
+		"de": "die Ehefrau",
+		"tr": "karı [eş]",
+		"ru": "жена (zhena)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "uncle",
+		"es": "el tío",
+		"fr": "l'oncle",
+		"it": "lo zio",
+		"de": "der Onkel",
+		"tr": "amca [dayı]",
+		"ru": "дядя (dyadya)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "aunt",
+		"es": "la tía",
+		"fr": "la tante",
+		"it": "la zia",
+		"de": "die Tante",
+		"tr": "hala [teyze]",
+		"ru": "тѐтя (tyotya)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "cousin",
+		"es": "el primo",
+		"fr": "le cousin",
+		"it": "il cugino",
+		"de": "der Cousin",
+		"tr": "kuzen",
+		"ru": "двоюродный брат (dvoyurodnyy brat)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "stepmother",
+		"es": "la madrastra",
+		"fr": "la belle-mère",
+		"it": "la matrigna",
+		"de": "die Stiefmutter",
+		"tr": "üvey anne",
+		"ru": "мачеха (machekha)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "stepfather",
+		"es": "el padrastro",
+		"fr": "le beau-père",
+		"it": "il patrigno",
+		"de": "der Stiefvater",
+		"tr": "üvey baba",
+		"ru": "отчим (otchim)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "stepson",
+		"es": "el hijastro",
+		"fr": "le beau-fils",
+		"it": "il figliastro",
+		"de": "der Stiefsohn",
+		"tr": "üvey oğul",
+		"ru": "пасынок (pasynok)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "stepdaughter",
+		"es": "la hijastra",
+		"fr": "la belle-fille",
+		"it": "la figliastra",
+		"de": "die Stieftochter",
+		"tr": "üvey kız",
+		"ru": "падчерица (padcheritsa)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "son-in-law",
+		"es": "el yerno",
+		"fr": "le gendre",
+		"it": "il genero",
+		"de": "der Schwiegersohn",
+		"tr": "damat",
+		"ru": "зять (zyat’)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "daughter-in-law",
+		"es": "la nuera",
+		"fr": "la belle-fille",
+		"it": "la nuora",
+		"de": "die Schwiegertochter",
+		"tr": "gelin",
+		"ru": "невестка (nevestka)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "mother-in-law",
@@ -493,7 +455,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "father-in-law",
@@ -509,7 +472,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "brother-in-law",
@@ -525,7 +489,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sister-in-law",
@@ -541,7 +506,76 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "relatives",
+		"es": "los parientes",
+		"fr": "les parents",
+		"it": "i parenti",
+		"de": "die Verwandten",
+		"tr": "akrabalar",
+		"ru": "родственники (rodstvenniki)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "generation",
+		"es": "la generación",
+		"fr": "la génération",
+		"it": "la generazione",
+		"de": "die Generation",
+		"tr": "nesil [kuşak]",
+		"ru": "поколение (pokoleniye)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "partner",
+		"es": "el/la compañero/-a",
+		"fr": "le/la partenaire",
+		"it": "il/la compagno/-a",
+		"de": "der Partner/die Partnerin",
+		"tr": "partner",
+		"ru": "партнѐр (partnyor)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "twins",
+		"es": "los gemelos",
+		"fr": "les jumeaux",
+		"it": "i gemelli",
+		"de": "die Zwillinge",
+		"tr": "ikizler",
+		"ru": "близнецы (bliznetsy)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "niece",
@@ -557,7 +591,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "nephew",
@@ -573,7 +608,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "baby",
@@ -589,7 +625,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "child",
@@ -605,7 +642,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "boy",
@@ -621,7 +659,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "girl",
@@ -637,7 +676,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "teenager",
@@ -653,7 +693,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "adult",
@@ -669,7 +710,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "man",
@@ -685,7 +727,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "woman",
@@ -701,7 +744,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "titles",
@@ -717,7 +761,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "Mr.",
@@ -733,7 +778,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "Mrs.",
@@ -749,7 +795,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "Miss/Ms",
@@ -765,7 +812,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "relationships",
@@ -781,7 +829,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "assistant",
@@ -797,7 +846,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "manager",
@@ -813,7 +863,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "business partner",
@@ -829,7 +880,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "employee",
@@ -845,7 +897,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "employer",
@@ -861,7 +914,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "colleague",
@@ -877,7 +931,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "office",
@@ -893,7 +948,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "neighbour",
@@ -909,7 +965,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "friend",
@@ -925,7 +982,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "acquaintance",
@@ -941,7 +999,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "boyfriend",
@@ -957,7 +1016,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "girlfriend",
@@ -973,7 +1033,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "couple",
@@ -989,7 +1050,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "fiancé / fiancée",
@@ -1005,7 +1067,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "engaged couple",
@@ -1021,7 +1084,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "emotions",
@@ -1037,7 +1101,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "happy",
@@ -1053,7 +1118,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "smile",
@@ -1069,7 +1135,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sad",
@@ -1085,7 +1152,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "excited",
@@ -1101,7 +1169,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "bored",
@@ -1117,7 +1186,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "surprised",
@@ -1133,7 +1203,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "scared",
@@ -1149,7 +1220,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "angry",
@@ -1165,7 +1237,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to frown",
@@ -1174,14 +1247,15 @@
 		"it": "aggrottare le ciglia",
 		"de": "die Stirn runzeln",
 		"tr": "kaşlarını çatmak",
-		"ru": "хмурый взгляд (khmuriy vzglyad)",
+		"ru": "хмуриться (hmuritsa)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "confused",
@@ -1197,7 +1271,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "worried",
@@ -1213,7 +1288,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "nervous",
@@ -1229,7 +1305,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "proud",
@@ -1245,7 +1322,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sure [certain]",
@@ -1261,7 +1339,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "embarrassed",
@@ -1277,7 +1356,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shy",
@@ -1293,7 +1373,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "upset",
@@ -1309,7 +1390,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to laugh",
@@ -1325,7 +1407,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to sigh",
@@ -1341,7 +1424,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to shout",
@@ -1357,7 +1441,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shocked",
@@ -1373,7 +1458,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to cry",
@@ -1389,7 +1475,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to faint",
@@ -1405,7 +1492,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to yawn",
@@ -1421,7 +1509,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to be born",
@@ -1437,7 +1526,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to start school",
@@ -1453,7 +1543,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to make friends",
@@ -1469,23 +1560,25 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to graduate",
-		"es": "licenciarse",
-		"fr": "obtenir sa licence",
-		"it": "laurearsi",
-		"de": "graduieren",
+		"es": "graduarse [licenciarse]",
+		"fr": "obtenir son diplôme",
+		"it": "laurearsi [diplomarsi]",
+		"de": "einen Abschluss machen [graduieren]",
 		"tr": "mezun olmak",
-		"ru": "окончить университет (okonchit’ universitet)",
+		"ru": "выпуститься (vypustit'sya)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to get a job",
@@ -1501,7 +1594,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to fall in love",
@@ -1517,7 +1611,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to get married",
@@ -1533,7 +1628,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to have a baby",
@@ -1549,7 +1645,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "birthday",
@@ -1565,7 +1662,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "wedding",
@@ -1581,7 +1679,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "divorce",
@@ -1597,7 +1696,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "funeral",
@@ -1613,7 +1713,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "christening",
@@ -1629,7 +1730,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to die",
@@ -1645,7 +1747,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "anniversary",
@@ -1661,7 +1764,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to emigrate",
@@ -1677,7 +1781,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "to retire",
@@ -1693,7 +1798,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "honeymoon",
@@ -1709,6 +1815,7 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	}
 ]
