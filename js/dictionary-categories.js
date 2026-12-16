@@ -10,7 +10,7 @@ const CATEGORIES = [
         "tr": "İnsanlar",
         "ru": "Люди (Lyudi)",
 		"po": "",
-		"count": 107
+		"count": 99
     },
     {
         "en": "Body",
