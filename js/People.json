@@ -323,6 +323,40 @@
 		"i": "en"
 	},
 	{
+		"en": "niece",
+		"es": "la sobrina",
+		"fr": "la nièce",
+		"it": "la nipote",
+		"de": "die Nichte",
+		"tr": "kız yeğen",
+		"ru": "племянница (plemyannitsa)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "nephew",
+		"es": "el sobrino",
+		"fr": "le neveu",
+		"it": "il nipote",
+		"de": "der Neffe",
+		"tr": "erkek yeğen",
+		"ru": "племянник (plemyannik)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
 		"en": "cousin",
 		"es": "el primo",
 		"fr": "le cousin",
@@ -544,23 +578,6 @@
 		"i": "en"
 	},
 	{
-		"en": "partner",
-		"es": "el/la compañero/-a",
-		"fr": "le/la partenaire",
-		"it": "il/la compagno/-a",
-		"de": "der Partner/die Partnerin",
-		"tr": "partner",
-		"ru": "партнѐр (partnyor)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
 		"en": "twins",
 		"es": "los gemelos",
 		"fr": "les jumeaux",
@@ -568,40 +585,6 @@
 		"de": "die Zwillinge",
 		"tr": "ikizler",
 		"ru": "близнецы (bliznetsy)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "niece",
-		"es": "la sobrina",
-		"fr": "la nièce",
-		"it": "la nipote",
-		"de": "die Nichte",
-		"tr": "kız yeğen",
-		"ru": "племянница (plemyannitsa)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "nephew",
-		"es": "el sobrino",
-		"fr": "le neveu",
-		"it": "il nipote",
-		"de": "der Neffe",
-		"tr": "erkek yeğen",
-		"ru": "племянник (plemyannik)",
 		"po": "",
 		"en_": "",
 		"es_": "",
@@ -748,91 +731,6 @@
 		"i": "en"
 	},
 	{
-		"en": "titles",
-		"es": "los tratamientos",
-		"fr": "les titres",
-		"it": "gli appellativi",
-		"de": "die Anreden",
-		"tr": "ünvanlar",
-		"ru": "обращения (obrashcheniya)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "Mr.",
-		"es": "Señor",
-		"fr": "Monsieur",
-		"it": "Signore",
-		"de": "Herr",
-		"tr": "Bay",
-		"ru": "господин (gospodin)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "Mrs.",
-		"es": "Señora",
-		"fr": "Madame",
-		"it": "Signora",
-		"de": "Frau",
-		"tr": "Bayan",
-		"ru": "госпожа (gospozha)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "Miss/Ms",
-		"es": "Señorita",
-		"fr": "Mademoiselle",
-		"it": "Signorina",
-		"de": "Fräulein",
-		"tr": "Bayan",
-		"ru": "-",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "relationships",
-		"es": "las relaciones",
-		"fr": "les relations",
-		"it": "i rapporti",
-		"de": "die Beziehungen",
-		"tr": "ilişkiler",
-		"ru": "отношения (otnosheniya)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
 		"en": "assistant",
 		"es": "la ayudante",
 		"fr": "l'assistante",
@@ -881,7 +779,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "business-partner"
 	},
 	{
 		"en": "employee",
@@ -1054,7 +952,7 @@
 		"i": "en"
 	},
 	{
-		"en": "fiancé / fiancée",
+		"en": "fiance / fiancee",
 		"es": "el prometido / la prometida",
 		"fr": "le fiancé / la fiancée",
 		"it": "il fidanzato / la fidanzata",
@@ -1068,24 +966,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "engaged couple",
-		"es": "la pareja prometida",
-		"fr": "les fiancés",
-		"it": "i fidanzati",
-		"de": "die Verlobten",
-		"tr": "nişanlı çift",
-		"ru": "помолвленная пара (pomolvlennaya)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
+		"i": "fiance"
 	},
 	{
 		"en": "emotions",
@@ -1105,13 +986,13 @@
 		"i": "en"
 	},
 	{
-		"en": "happy",
-		"es": "contento",
-		"fr": "heureux",
-		"it": "contento",
-		"de": "glücklich",
-		"tr": "mutlu",
-		"ru": "радостный (radosniy)",
+		"en": "smile",
+		"es": "la sonrisa",
+		"fr": "le sourire",
+		"it": "il sorriso",
+		"de": "das Lächeln",
+		"tr": "gülümseme [tebessüm]",
+		"ru": "улыбка (ulybka)",
 		"po": "",
 		"en_": "",
 		"es_": "",
@@ -1122,13 +1003,13 @@
 		"i": "en"
 	},
 	{
-		"en": "smile",
-		"es": "la sonrisa",
-		"fr": "le sourire",
-		"it": "il sorriso",
-		"de": "das Lächeln",
-		"tr": "gülümseme [tebessüm]",
-		"ru": "улыбка (ulybka)",
+		"en": "happy",
+		"es": "contento",
+		"fr": "heureux",
+		"it": "contento",
+		"de": "glücklich",
+		"tr": "mutlu",
+		"ru": "радостный (radosniy)",
 		"po": "",
 		"en_": "",
 		"es_": "",
@@ -1241,23 +1122,6 @@
 		"i": "en"
 	},
 	{
-		"en": "to frown",
-		"es": "fruncir el ceño",
-		"fr": "froncer les sourcils",
-		"it": "aggrottare le ciglia",
-		"de": "die Stirn runzeln",
-		"tr": "kaşlarını çatmak",
-		"ru": "хмуриться (hmuritsa)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
 		"en": "confused",
 		"es": "confundido",
 		"fr": "confus",
@@ -1340,7 +1204,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "sure"
 	},
 	{
 		"en": "embarrassed",
@@ -1394,6 +1258,40 @@
 		"i": "en"
 	},
 	{
+		"en": "shocked",
+		"es": "conmocionado [impactado]",
+		"fr": "choqué",
+		"it": "scioccato",
+		"de": "schockiert",
+		"tr": "şok olmuş",
+		"ru": "шокированный (shokirovanniy)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "shocked"
+	},
+	{
+		"en": "to frown",
+		"es": "fruncir el ceño",
+		"fr": "froncer les sourcils",
+		"it": "aggrottare le ciglia",
+		"de": "die Stirn runzeln",
+		"tr": "kaşlarını çatmak",
+		"ru": "хмуриться (hmuritsa)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "frown"
+	},
+	{
 		"en": "to laugh",
 		"es": "reír",
 		"fr": "rire",
@@ -1408,7 +1306,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "laugh"
 	},
 	{
 		"en": "to sigh",
@@ -1425,7 +1323,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "sigh"
 	},
 	{
 		"en": "to shout",
@@ -1442,24 +1340,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "shocked",
-		"es": "conmocionado [impactado]",
-		"fr": "choqué",
-		"it": "scioccato",
-		"de": "schockiert",
-		"tr": "şok olmuş",
-		"ru": "шокированный (shokirovanniy)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
+		"i": "shout"
 	},
 	{
 		"en": "to cry",
@@ -1476,7 +1357,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "cry"
 	},
 	{
 		"en": "to faint",
@@ -1493,7 +1374,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "faint"
 	},
 	{
 		"en": "to yawn",
@@ -1510,7 +1391,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "yawn"
 	},
 	{
 		"en": "to be born",
@@ -1527,7 +1408,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "born"
 	},
 	{
 		"en": "to start school",
@@ -1544,7 +1425,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "start-school"
 	},
 	{
 		"en": "to make friends",
@@ -1552,7 +1433,7 @@
 		"fr": "se faire des amis",
 		"it": "fare amicizia",
 		"de": "sich befreunden",
-		"tr": "arkadaş olmak",
+		"tr": "arkadaş edinmek [arkadaşlık kurmak]",
 		"ru": "подружиться (podruzhitsa)",
 		"po": "",
 		"en_": "",
@@ -1561,7 +1442,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "make-friend"
 	},
 	{
 		"en": "to graduate",
@@ -1578,7 +1459,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "graduate"
 	},
 	{
 		"en": "to get a job",
@@ -1595,7 +1476,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "get-job"
 	},
 	{
 		"en": "to fall in love",
@@ -1612,7 +1493,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "fall-in-love"
 	},
 	{
 		"en": "to get married",
@@ -1629,7 +1510,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "marry"
 	},
 	{
 		"en": "to have a baby",
@@ -1646,7 +1527,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "have-baby"
 	},
 	{
 		"en": "birthday",
@@ -1717,7 +1598,7 @@
 		"i": "en"
 	},
 	{
-		"en": "christening",
+		"en": "baptism [christening]",
 		"es": "el bautizo",
 		"fr": "le baptême",
 		"it": "il battesimo",
@@ -1731,7 +1612,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "baptism"
 	},
 	{
 		"en": "to die",
@@ -1748,24 +1629,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
-	},
-	{
-		"en": "anniversary",
-		"es": "el aniversario",
-		"fr": "l'anniversaire",
-		"it": "l'anniverario",
-		"de": "der Hochzeitstag",
-		"tr": "yıl dönümü",
-		"ru": "юбилей (yubiley)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
+		"i": "die"
 	},
 	{
 		"en": "to emigrate",
@@ -1782,7 +1646,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "emigrate"
 	},
 	{
 		"en": "to retire",
@@ -1799,7 +1663,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "en"
+		"i": "retire"
 	},
 	{
 		"en": "honeymoon",
