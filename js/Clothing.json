@@ -13,23 +13,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "baby",
-		"es": "el bebé",
-		"fr": "le bébé",
-		"it": "il bimbo",
-		"de": "das Baby",
-		"tr": "bebek",
-		"ru": "младенец (mladenets)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "child-clothes"
 	},
 	{
 		"en": "popper [snap]",
@@ -45,10 +30,11 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "popper"
 	},
 	{
-		"en": "babygro",
+		"en": "babygro [sleepsuit]",
 		"es": "el pelele con pies",
 		"fr": "la grenouillère",
 		"it": "la tutina",
@@ -61,15 +47,16 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "babygro"
 	},
 	{
-		"en": "vest [undershirt]",
+		"en": "vest [bodysuit]",
 		"es": "el body",
 		"fr": "le tricot de corps",
 		"it": "la canottiera",
 		"de": "das Hemdchen",
-		"tr": "iç gömleği [fanila]",
+		"tr": "zıbın",
 		"ru": "боди (bodi)",
 		"po": "",
 		"en_": "",
@@ -77,23 +64,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "sleepsuit",
-		"es": "el pijama enterizo",
-		"fr": "le pyjama",
-		"it": "il pigiamino",
-		"de": "der Schlafanzug",
-		"tr": "uyku tulumu",
-		"ru": "комбинезон для сна (kombinezon dlya sna)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "vest"
 	},
 	{
 		"en": "snowsuit",
@@ -109,7 +81,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "bib",
@@ -125,7 +98,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "mittens",
@@ -141,7 +115,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "booties",
@@ -157,39 +132,25 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "disposable nappy",
-		"es": "el pañal desechable",
-		"fr": "la couche jetable",
-		"it": "il pannolino usa e getta",
-		"de": "die Wegwerfwindel",
-		"tr": "tek kullanımlık bez",
-		"ru": "одноразовый подгузник (odnorazoviy podguznik)",
+		"en": "diaper [nappy]",
+		"es": "el pañal",
+		"fr": "la couche",
+		"it": "il pannolino",
+		"de": "die Windel",
+		"tr": "bebek bezi",
+		"ru": "подгузник (podguznik)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "toddler",
-		"es": "el niño pequeño",
-		"fr": "le petit enfant",
-		"it": "il bambino piccolo",
-		"de": "das Kleinkind",
-		"tr": "küçük çocuk",
-		"ru": "малыш malysh()",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "diaper"
 	},
 	{
 		"en": "sunhat",
@@ -205,7 +166,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "apron",
@@ -221,7 +183,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "dungarees",
@@ -237,23 +200,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "shorts",
-		"es": "los pantalones cortos",
-		"fr": "le bermuda",
-		"it": "i pantaloncini",
-		"de": "die Shorts",
-		"tr": "şort",
-		"ru": " ()",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "T-shirt",
@@ -269,7 +217,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "skirt",
@@ -285,7 +234,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "dress",
@@ -301,7 +251,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sandals",
@@ -317,23 +268,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "hood",
-		"es": "la capucha",
-		"fr": "la capuche",
-		"it": "il cappuccio",
-		"de": "die Kapuze",
-		"tr": "kapüşon [başlık]",
-		"ru": "капюшон (kapyushon)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "raincoat",
@@ -349,79 +285,50 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "jeans",
-		"es": "los pantalones vaqueros",
-		"fr": "le jean",
-		"it": "i jeans",
-		"de": "die Jeans",
-		"tr": "kot",
-		"ru": "джинсы (dzhinsy)",
+		"en": "hood",
+		"es": "la capucha",
+		"fr": "la capuche",
+		"it": "il cappuccio",
+		"de": "die Kapuze",
+		"tr": "kapüşon [başlık]",
+		"ru": "капюшон (kapyushon)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "backpack",
-		"es": "la mochila",
-		"fr": "le sac à dos",
-		"it": "lo zaino",
-		"de": "der Rucksack",
-		"tr": "sırt çantası",
-		"ru": "рюкзак (ryukzak)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "duffel coat",
+		"en": "duffle coat",
 		"es": "la trenca",
-		"fr": "le duffel-coat",
+		"fr": "le duffle-coat",
 		"it": "il montgomery",
 		"de": "der Dufflecoat",
-		"tr": "kapüşonlu yün palto",
-		"ru": "ороткое  спортивное пальто (korotkoye sportivnoye pal’to)",
+		"tr": "çubuk düğmeli kaban",
+		"ru": "дафлкот (daflkot)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "duffle-coat"
 	},
 	{
-		"en": "scarf",
-		"es": "la bufanda",
-		"fr": "l'écharpe",
-		"it": "la sciarpa",
-		"de": "der Schal",
-		"tr": "atkı",
-		"ru": "шарф (sharf)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "anorak [parka]",
-		"es": "el chaquetón",
+		"en": "anorak",
+		"es": "el anorak",
 		"fr": "l'anorak",
-		"it": "il giaccone",
+		"it": "l'anorak",
 		"de": "der Anorak",
-		"tr": "mont [parka]",
+		"tr": "anorak [rüzgarlık]",
 		"ru": "анорак (anorak)",
 		"po": "",
 		"en_": "",
@@ -429,7 +336,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "wellington boots [rain boots]",
@@ -445,15 +353,16 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "rain-boots"
 	},
 	{
-		"en": "nightwear",
-		"es": "la ropa para dormir",
+		"en": "nightwear [sleepwear]",
+		"es": "la ropa de dormir",
 		"fr": "les vêtements de nuit",
-		"it": "gli indumenti per la notte",
+		"it": "la biancheria da notte",
 		"de": "die Nachtwäsche",
-		"tr": "gece kıyafeti",
+		"tr": "gecelik kıyafetler",
 		"ru": "одежда для сна (odezhda dlya sna)",
 		"po": "",
 		"en_": "",
@@ -461,7 +370,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "nightwear"
 	},
 	{
 		"en": "dressing gown",
@@ -477,7 +387,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "dressing-gown"
 	},
 	{
 		"en": "bathrobe",
@@ -493,23 +404,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "nightie [nightgown]",
-		"es": "el camisón",
-		"fr": "la chemise de nuit",
-		"it": "la camicia da notte",
-		"de": "das Nachthemd",
-		"tr": "gecelik",
-		"ru": "ночная рубашка (nochnaya rubashka)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "slippers",
@@ -525,7 +421,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "trainers",
@@ -541,7 +438,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "tracksuit",
@@ -557,7 +455,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "leggings",
@@ -573,7 +472,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "men's clothing",
@@ -581,7 +481,7 @@
 		"fr": "les vêtements pour hommes",
 		"it": "l'abbigliamento da uomo",
 		"de": "die Herrenkleidung",
-		"tr": "erkek kıyafeti",
+		"tr": "erkek giyim",
 		"ru": "мужская одежда (muzhskaya odezhda)",
 		"po": "",
 		"en_": "",
@@ -589,7 +489,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "men-clothing"
 	},
 	{
 		"en": "collar",
@@ -605,7 +506,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "tie",
@@ -621,7 +523,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "jacket",
@@ -637,7 +540,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "trousers",
@@ -653,7 +557,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "leather shoes",
@@ -669,7 +574,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "leather-shoes"
 	},
 	{
 		"en": "cuff",
@@ -685,7 +591,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "button",
@@ -701,7 +608,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "business suit",
@@ -717,23 +625,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "belt",
-		"es": "el cinturón",
-		"fr": "la ceinture",
-		"it": "la cintura",
-		"de": "der Gürtel",
-		"tr": "kemer",
-		"ru": "пояс (poyas)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "business-suit"
 	},
 	{
 		"en": "lapel",
@@ -749,7 +642,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "buttonhole",
@@ -765,7 +659,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "pocket",
@@ -781,7 +676,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "lining",
@@ -797,39 +693,59 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "raincoat",
-		"es": "la gabardina",
-		"fr": "l'imperméable",
-		"it": "l'impermeabile",
-		"de": "der Regenmantel",
-		"tr": "trençkot",
-		"ru": "плащ (plashch)",
+		"en": "coat [short coat]",
+		"es": "el chaquetón",
+		"fr": "le caban",
+		"it": "il cappotto corto [il caban]",
+		"de": "der Kurzmantel",
+		"tr": "kaban",
+		"ru": "полупальто (polupal'to)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "kaban"
 	},
 	{
-		"en": "coat",
+		"en": "coat [overcoat]",
 		"es": "el abrigo",
 		"fr": "le manteau",
 		"it": "il cappotto",
 		"de": "der Mantel",
-		"tr": "kaban [palto]",
-		"ru": "пальто (pal’to)",
+		"tr": "palto",
+		"ru": "пальто (pal'to)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "palto"
+	},
+	{
+		"en": "jacket [winter jacket]",
+		"es": "la chaqueta [la cazadora]",
+		"fr": "le blouson [la veste]",
+		"it": "il giubbotto",
+		"de": "die Jacke",
+		"tr": "mont",
+		"ru": "куртка (kurtka)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "mont"
 	},
 	{
 		"en": "underwear",
@@ -845,7 +761,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "cardigan",
@@ -861,7 +778,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "blazer",
@@ -877,7 +795,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "waistcoat [vest]",
@@ -893,7 +812,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "waistcoat"
 	},
 	{
 		"en": "V-neck",
@@ -909,7 +829,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "round neck",
@@ -925,7 +846,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "roundneck"
 	},
 	{
 		"en": "sweatshirt",
@@ -941,7 +863,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shirt",
@@ -957,7 +880,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sweater",
@@ -973,7 +897,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "pyjamas",
@@ -989,7 +914,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "undershirt",
@@ -1005,7 +931,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shorts",
@@ -1021,7 +948,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "briefs",
@@ -1037,7 +965,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "boxer shorts",
@@ -1053,7 +982,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "boxer"
 	},
 	{
 		"en": "socks",
@@ -1069,11 +999,12 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "jeans",
-		"es": "los tejanos",
+		"es": "los tejanos [los pantalones vaqueros]",
 		"fr": "le jean",
 		"it": "i jeans",
 		"de": "die Jeans",
@@ -1085,7 +1016,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "casual wear",
@@ -1101,7 +1033,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "casual"
 	},
 	{
 		"en": "women's clothing",
@@ -1109,7 +1042,7 @@
 		"fr": "les vêtements pour femmes",
 		"it": "l'abbigliamento da donna",
 		"de": "die Damenkleidung",
-		"tr": "kadın kıyafeti",
+		"tr": "kadın giyim",
 		"ru": "женская одежда (zhenskaya odezhda)",
 		"po": "",
 		"en_": "",
@@ -1117,7 +1050,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "women-clothing"
 	},
 	{
 		"en": "sleeve",
@@ -1133,7 +1067,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "seam",
@@ -1149,7 +1084,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "hem",
@@ -1165,7 +1101,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shoes",
@@ -1181,23 +1118,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "ankle length",
-		"es": "largo",
-		"fr": "long",
-		"it": "alla caviglia",
-		"de": "knöchellang",
-		"tr": "ayak bileği uzunluğunda",
-		"ru": "в пол (v pol)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "strapless",
@@ -1213,7 +1135,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "evening dress",
@@ -1229,7 +1152,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "evening-dress"
 	},
 	{
 		"en": "sleeveless",
@@ -1245,7 +1169,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "knee-length",
@@ -1261,7 +1186,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "knee-length"
 	},
 	{
 		"en": "blouse",
@@ -1277,7 +1203,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "lingerie",
@@ -1293,7 +1220,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "stocking",
@@ -1309,7 +1237,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "tights [pantyhose]",
@@ -1325,10 +1254,11 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "tights"
 	},
 	{
-		"en": "dressing gown [robe]",
+		"en": "robe",
 		"es": "la bata",
 		"fr": "le peignoir",
 		"it": "la vestaglia",
@@ -1341,7 +1271,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "slip",
@@ -1357,7 +1288,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "strap",
@@ -1373,7 +1305,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "camisole",
@@ -1389,7 +1322,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "bustier",
@@ -1405,10 +1339,11 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "nightdress [nightgown]",
+		"en": "nightgown [nightdress]",
 		"es": "el camisón",
 		"fr": "la chemise de nuit",
 		"it": "la camicia da notte",
@@ -1421,7 +1356,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "nightgown"
 	},
 	{
 		"en": "knickers [underpants]",
@@ -1437,7 +1373,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "underpants"
 	},
 	{
 		"en": "bra",
@@ -1453,7 +1390,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "wedding dress",
@@ -1469,7 +1407,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "wedding-dress"
 	},
 	{
 		"en": "lace",
@@ -1485,7 +1424,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "veil",
@@ -1501,7 +1441,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "corset",
@@ -1517,23 +1458,25 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "garter",
-		"es": "la liga",
-		"fr": "la jarretière",
-		"it": "la giarrettiera",
-		"de": "das Strumpfband",
-		"tr": "jartiyer",
-		"ru": "подвязки (podvyazki)",
+		"en": "garter belt [suspender belt]",
+		"es": "el liguero",
+		"fr": "le porte-jarretelles",
+		"it": "il reggicalze",
+		"de": "der Strumpfhalter",
+		"tr": "jartiyer kemeri",
+		"ru": "пояс для чулок (poyas dlya chulok)",
 		"po": "",
 		"en_": "",
 		"es_": "",
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "garter-belt"
 	},
 	{
 		"en": "waistband",
@@ -1549,7 +1492,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "tailored",
@@ -1565,7 +1509,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shoulder pad",
@@ -1581,7 +1526,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "vatka"
 	},
 	{
 		"en": "accessories",
@@ -1597,7 +1543,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "cap",
@@ -1613,7 +1560,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "hat",
@@ -1629,7 +1577,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "scarf",
@@ -1645,7 +1594,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "belt",
@@ -1661,7 +1611,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "buckle",
@@ -1677,7 +1628,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "handkerchief",
@@ -1693,7 +1645,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "bow tie",
@@ -1709,7 +1662,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "bow-tie"
 	},
 	{
 		"en": "tie-pin",
@@ -1725,7 +1679,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "gloves",
@@ -1741,7 +1696,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "umbrella",
@@ -1757,7 +1713,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "jewellery",
@@ -1773,7 +1730,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "pendant",
@@ -1789,7 +1747,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "brooch",
@@ -1805,10 +1764,11 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "cuff links",
+		"en": "cufflink",
 		"es": "el gemelo",
 		"fr": "le bouton de manchette",
 		"it": "il gemello",
@@ -1821,7 +1781,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "bracelet",
@@ -1837,7 +1798,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "chain",
@@ -1853,7 +1815,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "stone",
@@ -1869,7 +1832,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "earrings",
@@ -1885,7 +1849,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "ring",
@@ -1901,7 +1866,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "necklace",
@@ -1917,10 +1883,11 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "string of pearls",
+		"en": "string of pearls [strand of pearls]",
 		"es": "el collar de perlas",
 		"fr": "le rang de perles",
 		"it": "il filo di perle",
@@ -1933,7 +1900,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "pearls"
 	},
 	{
 		"en": "watch",
@@ -1949,7 +1917,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "bag",
@@ -1965,7 +1934,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "wallet",
@@ -1981,7 +1951,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "purse",
@@ -1997,7 +1968,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "shoulder bag",
@@ -2013,7 +1985,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "shoulder-bag"
 	},
 	{
 		"en": "briefcase",
@@ -2029,7 +2002,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "handbag",
@@ -2045,7 +2019,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "backpack",
@@ -2061,7 +2036,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "lace-up",
@@ -2077,7 +2053,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sole",
@@ -2093,7 +2070,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "lace",
@@ -2109,7 +2087,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "shoe-lace"
 	},
 	{
 		"en": "boot",
@@ -2125,7 +2104,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "flip-flop",
@@ -2141,7 +2121,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "brogue",
@@ -2157,7 +2138,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "high-heeled shoe",
@@ -2173,7 +2155,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "high-heel"
 	},
 	{
 		"en": "wedge",
@@ -2189,7 +2172,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "sandal",
@@ -2205,23 +2189,8 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
-	},
-	{
-		"en": "moccasin",
-		"es": "el mocasín",
-		"fr": "le mocassin",
-		"it": "il mocassino",
-		"de": "der Mokassin",
-		"tr": "makosen",
-		"ru": "мокасин (mokasin)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
 		"en": "slip-on",
@@ -2237,10 +2206,11 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "en"
 	},
 	{
-		"en": "pump",
+		"en": "ballet flats",
 		"es": "la bailarina",
 		"fr": "la ballerine",
 		"it": "la ballerina",
@@ -2253,6 +2223,7 @@
 		"fr_": "",
 		"it_": "",
 		"de_": "",
-		"tr_": ""
+		"tr_": "",
+		"i": "babet"
 	}
 ]
