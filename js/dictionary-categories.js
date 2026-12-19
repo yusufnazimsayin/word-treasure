@@ -32,7 +32,7 @@ const CATEGORIES = [
         "tr": "Giyim",
         "ru": "Одежда (Odezhda)",
 		"po": "",
-		"count": 141
+		"count": 131
     },
     {
         "en": "Beauty",
