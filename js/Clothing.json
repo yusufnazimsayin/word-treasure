@@ -409,7 +409,7 @@
 	},
 	{
 		"en": "slippers",
-		"es": "las pantuflas",
+		"es": "las pantuflas [as zapatillas de casa]",
 		"fr": "les pantoufles",
 		"it": "le pantofole",
 		"de": "die Hausschuhe",
@@ -2108,23 +2108,6 @@
 		"i": "en"
 	},
 	{
-		"en": "flip-flop",
-		"es": "la chancla",
-		"fr": "la tong",
-		"it": "l'infradito",
-		"de": "die Strandsandale",
-		"tr": "parmak arası terlik",
-		"ru": "вьетнамки (v’yetnamki)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "en"
-	},
-	{
 		"en": "brogue",
 		"es": "el zapato de caballero",
 		"fr": "la chaussure de cuir",
@@ -2225,5 +2208,39 @@
 		"de_": "",
 		"tr_": "",
 		"i": "babet"
+	},
+	{
+		"en": "slides",
+		"es": "las chanclas [las ojotas]",
+		"fr": "les claquettes",
+		"it": "le ciabatte",
+		"de": "die Badelatschen",
+		"tr": "terlik",
+		"ru": "шлёпанцы (shlyopants)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
+	},
+	{
+		"en": "flip-flops [thongs]",
+		"es": "las chanclas [las ojotas]",
+		"fr": "les tongs",
+		"it": "le infradito",
+		"de": "die Strandsandalen [die Flip-Flops]",
+		"tr": "parmak arası terlikler",
+		"ru": "вьетнамки (v’yetnamki) [сланцы (slantsy)]",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "en"
 	}
 ]
