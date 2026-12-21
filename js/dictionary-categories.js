@@ -43,7 +43,7 @@ const CATEGORIES = [
         "tr": "Güzellik",
         "ru": "",
 		"po": "",
-		"count": 78
+		"count": 76
     },
     {
         "en": "Health",
