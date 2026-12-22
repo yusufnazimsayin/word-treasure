@@ -41,7 +41,7 @@ const CATEGORIES = [
         "it": "Bellezza",
         "de": "Schönheit",
         "tr": "Güzellik",
-        "ru": "Бьюти (Byuti)",
+        "ru": "Красота (Krasota)",
 		"po": "",
 		"count": 76
     },
