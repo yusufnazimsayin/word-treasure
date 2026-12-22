@@ -21,7 +21,7 @@ const CATEGORIES = [
         "tr": "Vücut",
         "ru": "Тело (Telo)",
 		"po": "",
-		"count": 123
+		"count": 133
     },
     {
         "en": "Clothing",
@@ -32,7 +32,7 @@ const CATEGORIES = [
         "tr": "Giyim",
         "ru": "Одежда (Odezhda)",
 		"po": "",
-		"count": 131
+		"count": 130
     },
     {
         "en": "Beauty",
@@ -41,7 +41,7 @@ const CATEGORIES = [
         "it": "Bellezza",
         "de": "Schönheit",
         "tr": "Güzellik",
-        "ru": "",
+        "ru": "Бьюти (Byuti)",
 		"po": "",
 		"count": 76
     },
