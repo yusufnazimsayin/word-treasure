@@ -52,9 +52,9 @@ const CATEGORIES = [
         "it": "Salute",
         "de": "Gesundheit",
         "tr": "Sağlık",
-        "ru": "",
+        "ru": "Здоровье (Zdorov’ye)",
 		"po": "",
-		"count": 215
+		"count": 224
     },
     {
         "en": "House",
