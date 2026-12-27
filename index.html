@@ -175,6 +175,37 @@
             opacity: 1;
         }
 
+        .btn-word {
+            background-image: linear-gradient(lightskyblue, dodgerblue, lightskyblue);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            padding: 0.75rem 3rem;   
+            width: 100%;
+            color: black;
+        }
+
+        .btn-word::before {
+            content: attr(data-flag); 
+            position: absolute;
+            left: 14px;
+            font-size: 2rem;
+            line-height: 1;
+        }
+
+        .btn-word::after {
+            content: "";
+            position: absolute;
+            right: 14px;
+            width: 24px;
+            height: 24px;
+            background-image: url("images/speaker.png"); 
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
         .example {
             position: relative;
             background-color: #8915c7;
@@ -303,23 +334,52 @@
                         <button type="button" class="d-block w-100 btn btn-option text-wrap"></button>
 
                         <div class="d-flex gap-4">
-                            <button type="button" class="btn btn-prev d-block w-100" id="prev-button"><img src="images/prev.png" style="width: 40px"/></button>
-                            <button type="button" class="btn btn-next d-block w-100" id="next-button"><img src="images/next.png" style="width: 40px"/></button>
+                            <button type="button" class="btn btn-prev d-block w-100" id="prev-button"><img src="images/prev.png" style="width: 30px"/></button>
+                            <button type="button" class="btn btn-next d-block w-100" id="next-button"><img src="images/next.png" style="width: 30px"/></button>
                         </div>
                         
                         <div class="example d-none" id="example-to"></div>
                     </div>
                 </div>    
             </div>
-            <div class="table-responsive table-card flex-grow-1 overflow-auto mt-0 d-none" id="dictionary" style="min-height: 0;">
+            <div class="table-responsive table-card flex-grow-1 overflow-auto mt-0 d-none" id="" style="min-height: 0;">
                 <table class="table table-bordered" id="table-dictionary"></table>
+            </div>
+
+            <div id="dictionary" class="flex-grow-1 mt-0 d-none" style="min-height: 0;">
+                <div class="row gap-1">
+                    <div class="d-flex lg:col-6 align-items-center justify-content-center">
+                        <img class="w-100 h-100 object-fit-cover rounded" src="" id="picture-2">
+                    </div>
+                    <div class="d-flex flex-column lg:col justify-content-between gap-3">
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇹🇷" data-lang="tr-TR"></button>
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇬🇧" data-lang="en-EN"></button>
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇪🇸" data-lang="es-ES"></button>
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇫🇷" data-lang="fr-FR"></button>
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇮🇹" data-lang="it-IT"></button>
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇩🇪" data-lang="de-DE"></button>
+
+                        <button type="button" class="d-block w-100 btn btn-word text-wrap" data-flag="🇷🇺" data-lang="ru-RU"></button>
+
+                        <div class="d-flex gap-4">
+                            <button type="button" class="btn btn-prev d-block w-100" id="prev-button-2"><img src="images/prev.png" style="width: 30px"/></button>
+                            <button type="button" class="btn btn-next d-block w-100" id="next-button-2"><img src="images/next.png" style="width: 30px"/></button>
+                        </div>
+                        
+                        <div class="example d-none" id="example-to"></div>
+                    </div>
+                </div>    
             </div>
         </div>
     </div>
 
 <script>
-
-    // "tr_": ""   "tr_": "",\n\t\t"i": "en"     ▶
 
     const WORD_TREASURE = (function () {
 
@@ -333,19 +393,23 @@
         const dictionaryTable = document.getElementById("table-dictionary");
         const questionButton = document.getElementById("question");
         const picture = document.getElementById("picture");
+        const picture2 = document.getElementById("picture-2");
         const example_from = document.getElementById("example-from");
         const example_to = document.getElementById("example-to");
         const optionButtons = document.querySelectorAll(".btn-option");
+        const wordButtons = document.querySelectorAll(".btn-word");
         const gameButton = document.getElementById("btn-guess-game");
         const dictionaryButton = document.getElementById("btn-dictionary");
         const nextButton = document.getElementById("next-button");
         const prevButton = document.getElementById("prev-button");
+        const nextButton2 = document.getElementById("next-button-2");
+        const prevButton2 = document.getElementById("prev-button-2");
         const categoriesButton = document.getElementById("btn-categories");
         const successDisplay = document.querySelector(".score-board .success");
         const failureDisplay = document.querySelector(".score-board .failure");
 
         let selectedCategory = "";
-        let currentIndex = -1;
+        let currentIndex = 0;
         let answer;
         let success = 0;
         let failure = 0;
@@ -431,16 +495,17 @@
             game.classList.add("d-none");
             dictionaryButton.classList.add("selected");
             gameButton.classList.remove("selected");
+            nextWords();
         });
 
         nextButton.addEventListener("click", async function () {
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
 
-            await getSelectedCategoryWords();
+        //    await getSelectedCategoryWords();
 
             if (!IS_SHUFFLE) {
-                currentIndex = ++currentIndex % SELECTED_WORDS.length;
+                currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
             }
 
             nextWord();
@@ -451,18 +516,28 @@
             example_to.classList.add("d-none");
 
             if (!IS_SHUFFLE) {
-                currentIndex--;
-
-                if (currentIndex < 0) {
-                    currentIndex = SELECTED_WORDS.length - 1;
-                }
+                currentIndex = (currentIndex - 1 + SELECTED_WORDS.length) % SELECTED_WORDS.length;
             }
 
             nextWord();
         });
 
+        nextButton2.addEventListener("click", function () {
+            nextWords();
+
+            currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
+        });   
+
+        prevButton2.addEventListener("click", function () {
+            currentIndex = (currentIndex - 1 + SELECTED_WORDS.length) % SELECTED_WORDS.length;
+
+            nextWords();
+        });  
+
         questionButton.addEventListener("click", function () {
             speakWord(this.innerHTML, SPEECH_CODES[from]);
+
+            nextWords();
         });
 
         optionButtons.forEach(button => {
@@ -495,24 +570,13 @@
                     failure++;
                     failureDisplay.innerHTML = `${failure}`;
                     button.classList.add("btn-false");
-
-                    /*
-                    setTimeout(function () {
-                        optionButtons.forEach(button => {
-                            if (button.dataset.answer) {
-                                button.classList.add("btn-true");
-
-                                if (answer[to + "_"]) {
-                                    example_from.classList.remove("d-none");
-                                    example_to.innerHTML = answer[to + "_"];
-                                    button.after(example_to);
-                                    example_to.classList.remove("d-none");
-                                }
-                            }
-                        });
-                    }, 1000);
-                    */
                 }
+            });
+        });
+
+        wordButtons.forEach(button => {
+            button.addEventListener("click", function () {
+                speakWord(this.innerHTML, this.dataset.lang);
             });
         });
 
@@ -548,6 +612,22 @@
             }
 
             dictionaryTable.innerHTML = rows;
+        }
+
+        function nextWords() { 
+            let word = SELECTED_WORDS[currentIndex];
+
+            wordButtons[0].innerHTML = word.tr;
+            wordButtons[1].innerHTML = word.en;
+            wordButtons[2].innerHTML = word.es;
+            wordButtons[3].innerHTML = word.fr;
+            wordButtons[4].innerHTML = word.it;
+            wordButtons[5].innerHTML = word.de;
+            wordButtons[6].innerHTML = word.ru;
+
+            let img = word.i === "en" ? word.en : word.i;
+
+            picture2.src = "images/pictures/" + selectedCategory + "/" + img + ".webp?" + Date.now();
         }
 
         function nextWord() {
@@ -637,6 +717,10 @@
             picture.src = "images/no-image.png";
         }
 
+        picture2.onerror = function() {
+            picture.src = "images/no-image.png";
+        }
+
         function speakWord(sourceText, langCode) {
             // Tarayıcı desteğini kontrol et
             if (!('speechSynthesis' in window)) {
@@ -654,7 +738,7 @@
             for(let word of words) {
                 const utterance = new SpeechSynthesisUtterance(word.replace("]", ""));
                 utterance.lang = langCode; // Örn: 'en-US', 'es-ES', 'fr-FR', 'de-DE', 'ru-RU'
-                utterance.rate = 0.8;      // Kelime telaffuzu için biraz daha yavaş ve net okuma hızı
+                utterance.rate = 0.9;      // Kelime telaffuzu için biraz daha yavaş ve net okuma hızı
 
                 window.speechSynthesis.speak(utterance);
             }
