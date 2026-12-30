@@ -494,11 +494,9 @@
             nextWords();
         });
 
-        nextButton.addEventListener("click", async function () {
+        nextButton.addEventListener("click", function () {
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
-
-            await getSelectedCategoryWords();
 
             currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
 
