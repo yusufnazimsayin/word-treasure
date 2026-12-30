@@ -342,10 +342,7 @@
                     </div>
                 </div>    
             </div>
-            <div class="table-responsive table-card flex-grow-1 overflow-auto mt-0 d-none" id="" style="min-height: 0;">
-                <table class="table table-bordered" id="table-dictionary"></table>
-            </div>
-
+           
             <div id="dictionary" class="flex-grow-1 mt-0 d-none" style="min-height: 0;">
                 <div class="row gap-1">
                     <div class="d-flex lg:col-6 align-items-center justify-content-center">
@@ -380,6 +377,8 @@
     </div>
 
 <script>
+
+    // "tr_": ""   "tr_": "",\n\t\t"i": "en"     ▶
 
     const WORD_TREASURE = (function () {
 
@@ -466,11 +465,6 @@
                 categories.classList.add("d-none");
 
                 words.classList.remove("d-none");
-
-            //    alert(SELECTED_WORDS.length);
-
-                nextWord();
-                listSelectedCategoryWords();   
             }
         });
 
@@ -488,6 +482,7 @@
             dictionary.classList.add("d-none");
             gameButton.classList.add("selected");
             dictionaryButton.classList.remove("selected");
+            nextWord();
         });
 
         dictionaryButton.addEventListener("click", function () {
@@ -495,6 +490,7 @@
             game.classList.add("d-none");
             dictionaryButton.classList.add("selected");
             gameButton.classList.remove("selected");
+            currentIndex = 0;
             nextWords();
         });
 
@@ -502,11 +498,9 @@
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
 
-        //    await getSelectedCategoryWords();
+            await getSelectedCategoryWords();
 
-            if (!IS_SHUFFLE) {
-                currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
-            }
+            currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
 
             nextWord();
         });
@@ -515,17 +509,16 @@
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
 
-            if (!IS_SHUFFLE) {
-                currentIndex = (currentIndex - 1 + SELECTED_WORDS.length) % SELECTED_WORDS.length;
-            }
+            currentIndex = (currentIndex - 1 + SELECTED_WORDS.length) % SELECTED_WORDS.length;
 
             nextWord();
         });
 
-        nextButton2.addEventListener("click", function () {
+        nextButton2.addEventListener("click", function () { 
+            currentIndex = (currentIndex + 1) % SELECTED_WORDS.length; 
+            
             nextWords();
-
-            currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
+    
         });   
 
         prevButton2.addEventListener("click", function () {
@@ -542,16 +535,11 @@
 
         optionButtons.forEach(button => {
             button.addEventListener("click", function () {
-            //    question.innerHTML += "<br/>" + answer[from + "_"];
 
                 if (button.classList.contains("btn-true")) {
                     speakWord(this.innerHTML, SPEECH_CODES[to]);
                     return;
                 }
-
-           //     optionButtons.forEach(button => { button.disabled = "disabled"; });
-
-           //     button.disabled = "";
 
                 if (button.dataset.answer) {
                     success++;
@@ -563,7 +551,6 @@
                         example_to.innerHTML = answer[to + "_"];
                         button.after(example_to);
                         example_to.classList.remove("d-none");
-                    //    button.innerHTML += "<br/>" + answer[to + "_"];
                     }
 
                 } else {
@@ -603,15 +590,6 @@
             const data = await response.json();
 
             SELECTED_WORDS = data;
-        }
-
-        function listSelectedCategoryWords() {
-            let rows = "";
-            for(let word of SELECTED_WORDS) {
-                rows += `<tr><td class="theme-info">${word[from]}</td><td class="theme-success">${word[to]}</td>`;
-            }
-
-            dictionaryTable.innerHTML = rows;
         }
 
         function nextWords() { 
@@ -718,7 +696,7 @@
         }
 
         picture2.onerror = function() {
-            picture.src = "images/no-image.png";
+            picture2.src = "images/no-image.png";
         }
 
         function speakWord(sourceText, langCode) {
