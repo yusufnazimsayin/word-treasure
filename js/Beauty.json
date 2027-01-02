@@ -1190,23 +1190,6 @@
 		"i": "en" 
 	},
 	{
-		"en": "tan skin",
-		"es": "la piel bronceada",
-		"fr": "la peau bronzée",
-		"it": "la pelle abbronzata",
-		"de": "die gebräunte Haut",
-		"tr": "bronz ten",
-		"ru": "загорелая кожа (zagorelaya kozha)",
-		"po": "",
-		"en_": "",
-		"es_": "",
-		"fr_": "",
-		"it_": "",
-		"de_": "",
-		"tr_": "",
-		"i": "tan-skin" 
-	},
-	{
 		"en": "fair skin",
 		"es": "la piel clara",
 		"fr": "la peau claire",
@@ -1239,6 +1222,23 @@
 		"de_": "",
 		"tr_": "",
 		"i": "medium-skin" 
+	},
+	{
+		"en": "tan skin",
+		"es": "la piel bronceada",
+		"fr": "la peau bronzée",
+		"it": "la pelle abbronzata",
+		"de": "die gebräunte Haut",
+		"tr": "bronz ten",
+		"ru": "загорелая кожа (zagorelaya kozha)",
+		"po": "",
+		"en_": "",
+		"es_": "",
+		"fr_": "",
+		"it_": "",
+		"de_": "",
+		"tr_": "",
+		"i": "tan-skin" 
 	},
 	{
 		"en": "dark skin",
