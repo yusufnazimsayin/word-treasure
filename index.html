@@ -6,7 +6,7 @@
     <title>Word Treasure</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-    <script src="js/dictionary-categories.js?v=19"></script>
+    <script src="js/dictionary-categories.js?v=20"></script>
 
     <style>
         @font-face {
@@ -494,9 +494,11 @@
             nextWords();
         });
 
-        nextButton.addEventListener("click", function () {
+        nextButton.addEventListener("click", async function () {
             example_from.classList.add("d-none");
             example_to.classList.add("d-none");
+
+            await getSelectedCategoryWords();
 
             currentIndex = (currentIndex + 1) % SELECTED_WORDS.length;
 
@@ -512,7 +514,9 @@
             nextWord();
         });
 
-        nextButton2.addEventListener("click", function () { 
+        nextButton2.addEventListener("click", async function () { 
+            await getSelectedCategoryWords();
+
             currentIndex = (currentIndex + 1) % SELECTED_WORDS.length; 
             
             nextWords();
@@ -723,7 +727,11 @@
         return {
             start: function () {
                 initCategories();
+            },
+            setIndex: function (index) {
+                currentIndex = index;
             }
+
         }
 
     })();
