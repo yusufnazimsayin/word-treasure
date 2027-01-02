@@ -63,9 +63,9 @@ const CATEGORIES = [
         "it": "Casa",
         "de": "Haus",
         "tr": "Ev",
-        "ru": "",
+        "ru": "Дom (Dom)",
 		"po": "",
-		"count": 308
+		"count": 290
     },
     {
         "en": "Workshop",
