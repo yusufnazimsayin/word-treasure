@@ -320,7 +320,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "vomit"
+		"i": "to-vomit"
 	},
 	
 	{
@@ -406,7 +406,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "faint"
+		"i": "to-faint"
 	},
 	{
 		"en": "measles",
@@ -1409,7 +1409,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "choke"
+		"i": "to-choke"
 	},
 	{
 		"en": "unconscious",
@@ -2344,7 +2344,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "brush"
+		"i": "to-brush-teeth"
 	},
 	{
 		"en": "braces",
@@ -3092,7 +3092,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "breastfeed"
+		"i": "to-breastfeed"
 	},
 	{
 		"en": "alternative therapy",
