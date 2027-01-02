@@ -1476,7 +1476,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "frown"
+		"i": "to-frown"
 	},
 	{
 		"en": "to laugh",
@@ -1493,7 +1493,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "laugh"
+		"i": "to-laugh"
 	},
 	{
 		"en": "to sigh",
@@ -1510,7 +1510,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "sigh"
+		"i": "to-sigh"
 	},
 	{
 		"en": "to shout",
@@ -1527,7 +1527,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "shout"
+		"i": "to-shout"
 	},
 	{
 		"en": "to cry",
@@ -1544,7 +1544,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "cry"
+		"i": "to-cry"
 	},
 	{
 		"en": "to faint",
@@ -1561,7 +1561,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "faint"
+		"i": "to-faint"
 	},
 	{
 		"en": "to yawn",
@@ -1578,7 +1578,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "yawn"
+		"i": "to-yawn"
 	},
 	{
 		"en": "to be born",
@@ -1595,7 +1595,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "born"
+		"i": "to-be-born"
 	},
 	{
 		"en": "to start school",
@@ -1612,7 +1612,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "start-school"
+		"i": "to-start-school"
 	},
 	{
 		"en": "to make friends",
@@ -1629,7 +1629,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "make-friend"
+		"i": "to-make-friend"
 	},
 	{
 		"en": "to graduate",
@@ -1646,7 +1646,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "graduate"
+		"i": "to-graduate"
 	},
 	{
 		"en": "to get a job",
@@ -1663,7 +1663,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "get-job"
+		"i": "to-get-job"
 	},
 	{
 		"en": "to fall in love",
@@ -1680,7 +1680,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "fall-in-love"
+		"i": "to-fall-in-love"
 	},
 	{
 		"en": "to get married",
@@ -1697,7 +1697,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "marry"
+		"i": "to-marry"
 	},
 	{
 		"en": "to have a baby",
@@ -1714,7 +1714,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "have-baby"
+		"i": "to-have-baby"
 	},
 	{
 		"en": "birthday",
@@ -1816,7 +1816,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "die"
+		"i": "to-die"
 	},
 	{
 		"en": "to emigrate",
@@ -1833,7 +1833,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "emigrate"
+		"i": "to-emigrate"
 	},
 	{
 		"en": "to retire",
@@ -1850,7 +1850,7 @@
 		"it_": "",
 		"de_": "",
 		"tr_": "",
-		"i": "retire"
+		"i": "to-retire"
 	},
 	{
 		"en": "honeymoon",
